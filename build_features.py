@@ -141,7 +141,8 @@ MORE_BTNS = ('<button class="mb-wx" type="button" data-v="weather"><span class="
   '<button class="mb-game mb-flap" type="button" data-v="flap"><span class="me">🪽</span>Cougar Dash</button>'
   '<button class="mb-game mb-ttt" type="button" data-v="ttt"><span class="me">❌⭕</span>Tic-Tac-Toe</button>'
   '<button class="mb-game mb-rocket" type="button" data-v="rocket"><span class="me">🚀</span>Cougar Rocket Run</button>'
-  '<button class="mb-game mb-bog" type="button" data-v="boogers"><span class="me">🟢</span>Tanner’s Boogers</button>')
+  '<button class="mb-game mb-bog" type="button" data-v="boogers"><span class="me">🟢</span>Tanner’s Boogers</button>'
+  '<button class="mb-game mb-bowl" type="button" data-v="bowl"><span class="me">🎳</span>Bowling</button>')
 MORE_VIEWS = ('<div class="mv" data-v="weather"><div class="mvh">🌤️ Highland weather</div>' + WX_HTML +
   '<div class="wxsub">Today plus the next 4 days &middot; Open-Meteo, updated every 30 min</div></div>'
   '<div class="mv" data-v="joke"><div class="fcard jk" id="fjk" role="button"><div class="fk"><span class="em">😂</span>Joke of the day</div>'
