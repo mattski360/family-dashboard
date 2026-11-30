@@ -705,8 +705,14 @@ def render_v3_byu_line(m: Model) -> str:
 # ------------------------------------------------------------------ hidden grades card (data.grades)
 # Not shown on the normal page: a display:none overlay opened by a quick triple-tap on the motto (see template JS).
 
-def grade_cls(pct: float) -> str:
-    return "ga" if pct >= 90 else ("gb" if pct >= 80 else "gc")
+GDASH = "\u2014"
+
+
+def grade_cls(pct) -> str:
+    """green >= 93 (exactly 93 is green), yellow 80 to < 93, red < 80; blank / 0.0 placeholder courses are neutral gray."""
+    if not isinstance(pct, (int, float)) or pct <= 0:
+        return "gn0"
+    return "ga" if pct >= 93 else ("gb" if pct >= 80 else "gc")
 
 
 def pct_txt(pct: float) -> str:
@@ -719,14 +725,14 @@ def render_v3_grades(m: Model) -> str:
     cols = []
     for kid in m.kids:
         k = g.get(kid["id"]) or {}
-        courses = [c for c in (k.get("courses") or []) if isinstance(c.get("pct"), (int, float))]
-        empty = k.get("connected") is False or not courses
+        courses = [c for c in (k.get("courses") or []) if isinstance(c.get("pct"), (int, float)) or c.get("pct") in (None, "")]
+        empty = k.get("connected") is False or not any(isinstance(c.get("pct"), (int, float)) for c in courses)
         if empty:
             body = '<div class="gnone">Not connected yet</div>'
         else:
-            courses.sort(key=lambda c: -c["pct"])
+            courses.sort(key=lambda c: -(c["pct"] if isinstance(c.get("pct"), (int, float)) else -1))
             rows = "".join(f'<div class="grow"><span class="gn">{esc(c.get("short") or c.get("name"))}</span>'
-                           f'<span class="gp {grade_cls(c["pct"])}">{pct_txt(c["pct"])}%</span></div>' for c in courses)
+                           f'<span class="gp {grade_cls(c.get("pct"))}">{pct_txt(c["pct"]) + "%" if isinstance(c.get("pct"), (int, float)) else GDASH}</span></div>' for c in courses)
             src = {"canvas": "Canvas", "veracross": "Veracross"}.get(k.get("source"), k.get("source") or "")
             asof = ""
             if k.get("as_of"):
