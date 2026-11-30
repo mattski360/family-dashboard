@@ -5,11 +5,11 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-11-29T20:08:19-07:00",
-    "school_feed_synced": "2026-11-28T20:59:43-07:00",
+    "last_updated": "2026-11-29T20:20:32-07:00",
+    "school_feed_synced": "2026-11-29T20:20:22-07:00",
     "school_feed_window": [
-      "2026-11-27",
-      "2026-12-19"
+      "2026-11-28",
+      "2026-12-20"
     ],
     "later_days": 8,
     "week_start": "2026-11-29",
@@ -582,22 +582,6 @@
       "priority": "normal",
       "kind": "event",
       "source": "family"
-    },
-    {
-      "id": "ahs-20261127-thanksgiving-holiday-break",
-      "date": "2026-11-27",
-      "start": null,
-      "end": null,
-      "title": "Thanksgiving Holiday Break",
-      "note": "",
-      "who": [
-        "luke",
-        "tanner"
-      ],
-      "flag": "no_school",
-      "priority": "high",
-      "kind": "school",
-      "source": "ahs_feed"
     },
     {
       "id": "ahs-20261130-school-resumes",
@@ -1305,7 +1289,7 @@
     "source": "H43 YW + YM Activities 2025 (Google Sheet, 2026 tab)",
     "source_url": "",
     "fallback_source_url": "https://www.highland43.org/wardannouncements",
-    "site_synced": "2026-11-28T20:59:44-07:00",
+    "site_synced": "2026-11-29T20:20:23-07:00",
     "note": "From the ward youth activities sheet; times/locations usually come by ward email/WhatsApp.",
     "youth_night": "Thu",
     "quorums": {
@@ -1467,7 +1451,7 @@
     "byu": {
       "team": "BYU Cougars",
       "source": {
-        "football": "ESPN site API team schedule (team 252)",
+        "football": "byucougars.com schedule page, results from ESPN site API (team 252)",
         "mbb": "byucougars.com schedule page, results from ESPN site API (team 252)"
       },
       "seasons": {
@@ -1476,7 +1460,7 @@
       },
       "games": [
         {
-          "id": "byu-football-401856775",
+          "id": "byu-football-2026-09-05-utah-tech",
           "sport": "football",
           "date": "2026-09-05",
           "start": "18:00",
@@ -1486,57 +1470,51 @@
           "tv_all": [
             "ESPN+"
           ],
-          "venue": "LaVell Edwards Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-09-06T00:00Z",
+          "result": "W 63-7",
           "espn_id": "401856775",
-          "completed": true,
-          "result": "W 63-7"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
-          "id": "byu-football-401856810",
+          "id": "byu-football-2026-09-12-arizona",
           "sport": "football",
           "date": "2026-09-12",
           "start": "13:30",
           "opponent": "Arizona",
           "home_away": "home",
-          "tv": "Fox",
+          "tv": "FOX",
           "tv_all": [
-            "Fox"
+            "FOX"
           ],
-          "venue": "LaVell Edwards Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-09-12T19:30Z",
+          "result": "W 28-17",
           "espn_id": "401856810",
-          "completed": true,
-          "result": "W 28-17"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
-          "id": "byu-football-401856795",
+          "id": "byu-football-2026-09-19-colorado-state",
           "sport": "football",
           "date": "2026-09-19",
-          "start": "18:15",
+          "start": "17:30",
           "opponent": "Colorado State",
           "home_away": "away",
           "tv": "CBS",
           "tv_all": [
             "CBS"
           ],
-          "venue": "Canvas Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-09-20T00:15Z",
+          "result": "W 41-23",
           "espn_id": "401856795",
-          "completed": true,
-          "result": "W 41-23"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
-          "id": "byu-football-401856818",
+          "id": "byu-football-2026-10-03-tcu",
           "sport": "football",
           "date": "2026-10-03",
           "start": "17:00",
@@ -1547,34 +1525,30 @@
             "ESPN",
             "Disney+"
           ],
-          "venue": "Amon G. Carter Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-10-03T23:00Z",
+          "result": "W 17-10",
           "espn_id": "401856818",
-          "completed": true,
-          "result": "W 17-10"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
-          "id": "byu-football-401856826",
+          "id": "byu-football-2026-10-09-iowa-state",
           "sport": "football",
           "date": "2026-10-09",
-          "start": "20:30",
+          "start": "20:15",
           "opponent": "Iowa State",
           "home_away": "home",
           "tv": "ESPN",
           "tv_all": [
             "ESPN"
           ],
-          "venue": "LaVell Edwards Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-10-10T02:30Z",
+          "result": "W 24-10",
           "espn_id": "401856826",
-          "completed": true,
-          "result": "W 24-10"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
           "id": "byu-mbb-2026-10-16-nebraska",
@@ -1590,7 +1564,7 @@
           "result": "W 72-61"
         },
         {
-          "id": "byu-football-401856809",
+          "id": "byu-football-2026-10-17-notre-dame",
           "sport": "football",
           "date": "2026-10-17",
           "start": "17:30",
@@ -1600,34 +1574,30 @@
           "tv_all": [
             "ABC"
           ],
-          "venue": "LaVell Edwards Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-10-17T23:30Z",
+          "result": "W 28-24",
           "espn_id": "401856809",
-          "completed": true,
-          "result": "W 28-24"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
-          "id": "byu-football-401856835",
+          "id": "byu-football-2026-10-24-ucf",
           "sport": "football",
           "date": "2026-10-24",
           "start": "13:30",
           "opponent": "UCF",
           "home_away": "away",
-          "tv": "Fox",
+          "tv": "FOX",
           "tv_all": [
-            "Fox"
+            "FOX"
           ],
-          "venue": "Acrisure Bounce House",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-10-24T19:30Z",
+          "result": "L 31-39",
           "espn_id": "401856835",
-          "completed": true,
-          "result": "L 31-39"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
           "id": "byu-mbb-2026-10-24-unlv",
@@ -1645,24 +1615,22 @@
           "result": "W 89-77"
         },
         {
-          "id": "byu-football-401856843",
+          "id": "byu-football-2026-10-31-arizona-state",
           "sport": "football",
           "date": "2026-10-31",
           "start": "13:30",
           "opponent": "Arizona State",
           "home_away": "home",
-          "tv": "Fox",
+          "tv": "FOX",
           "tv_all": [
-            "Fox"
+            "FOX"
           ],
-          "venue": "LaVell Edwards Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-10-31T19:30Z",
+          "result": "W 27-20",
           "espn_id": "401856843",
-          "completed": true,
-          "result": "W 27-20"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
           "id": "byu-mbb-2026-11-02-ohio-state",
@@ -1701,7 +1669,7 @@
           "completed": true
         },
         {
-          "id": "byu-football-401856849",
+          "id": "byu-football-2026-11-07-utah",
           "sport": "football",
           "date": "2026-11-07",
           "start": "10:00",
@@ -1711,14 +1679,12 @@
           "tv_all": [
             "ABC"
           ],
-          "venue": "Rice-Eccles Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-11-07T17:00Z",
+          "result": "L 20-28",
           "espn_id": "401856849",
-          "completed": true,
-          "result": "L 20-28"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
           "id": "byu-mbb-2026-11-10-queens",
@@ -1757,24 +1723,22 @@
           "completed": true
         },
         {
-          "id": "byu-football-401856858",
+          "id": "byu-football-2026-11-14-baylor",
           "sport": "football",
           "date": "2026-11-14",
           "start": "17:00",
           "opponent": "Baylor",
           "home_away": "home",
-          "tv": "Fox",
+          "tv": "FOX",
           "tv_all": [
-            "Fox"
+            "FOX"
           ],
-          "venue": "LaVell Edwards Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-11-15T00:00Z",
+          "result": "W 28-7",
           "espn_id": "401856858",
-          "completed": true,
-          "result": "W 28-7"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
           "id": "byu-mbb-2026-11-18-northern-colorado",
@@ -1795,7 +1759,7 @@
           "completed": true
         },
         {
-          "id": "byu-football-401856866",
+          "id": "byu-football-2026-11-21-kansas",
           "sport": "football",
           "date": "2026-11-21",
           "start": "10:00",
@@ -1805,14 +1769,12 @@
           "tv_all": [
             "ABC"
           ],
-          "venue": "David Booth Kansas Memorial Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-11-21T17:00Z",
+          "result": "W 31-29",
           "espn_id": "401856866",
-          "completed": true,
-          "result": "W 31-29"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
           "id": "byu-mbb-2026-11-23-washington",
@@ -1869,24 +1831,22 @@
           "completed": true
         },
         {
-          "id": "byu-football-401856876",
+          "id": "byu-football-2026-11-28-cincinnati",
           "sport": "football",
           "date": "2026-11-28",
           "start": "13:30",
           "opponent": "Cincinnati",
           "home_away": "home",
-          "tv": "Fox",
+          "tv": "FOX",
           "tv_all": [
-            "Fox"
+            "FOX"
           ],
-          "venue": "LaVell Edwards Stadium",
+          "venue": null,
           "note": null,
-          "postseason": false,
-          "status": "STATUS_FINAL",
-          "espn_utc": "2026-11-28T20:30Z",
+          "result": "W 42-10",
           "espn_id": "401856876",
-          "completed": true,
-          "result": "W 42-10"
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
           "id": "byu-mbb-2026-12-05-northwestern",
@@ -2301,7 +2261,7 @@
           "opp_rank_poll": "AP"
         }
       ],
-      "updated": "2026-11-28T20:59:52-07:00",
+      "updated": "2026-11-29T20:20:32-07:00",
       "summary": {
         "football": {
           "record": "10-2",
@@ -2309,15 +2269,15 @@
           "polls": [
             {
               "poll": "AP",
-              "rank": 11,
-              "as_of": "2026-11-22",
-              "week": "2026 NCAA Football Rankings - AP Poll Week 13"
+              "rank": 9,
+              "as_of": "2026-11-29",
+              "week": "2026 NCAA Football Rankings - AP Poll Week 14"
             },
             {
               "poll": "Coaches",
-              "rank": 11,
-              "as_of": "2026-11-22",
-              "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 13"
+              "rank": 10,
+              "as_of": "2026-11-29",
+              "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 14"
             },
             {
               "poll": "CFP",
@@ -2328,22 +2288,22 @@
           ],
           "polls_checked": [
             {
-              "poll": "CFP",
-              "as_of": "2026-11-24",
-              "week": "2026 NCAA Football Rankings - CFP Rankings Week 13"
-            },
-            {
               "poll": "AP",
-              "as_of": "2026-11-22",
-              "week": "2026 NCAA Football Rankings - AP Poll Week 13"
+              "as_of": "2026-11-29",
+              "week": "2026 NCAA Football Rankings - AP Poll Week 14"
             },
             {
               "poll": "Coaches",
-              "as_of": "2026-11-22",
-              "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 13"
+              "as_of": "2026-11-29",
+              "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 14"
+            },
+            {
+              "poll": "CFP",
+              "as_of": "2026-11-24",
+              "week": "2026 NCAA Football Rankings - CFP Rankings Week 13"
             }
           ],
-          "checked": "2026-11-28T20:59:51-07:00"
+          "checked": "2026-11-29T20:20:31-07:00"
         },
         "mbb": {
           "record": "7-1",
@@ -2374,7 +2334,7 @@
               "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 4"
             }
           ],
-          "checked": "2026-11-28T20:59:52-07:00"
+          "checked": "2026-11-29T20:20:32-07:00"
         }
       },
       "fight_song": {
