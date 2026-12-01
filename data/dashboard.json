@@ -5,7 +5,7 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-11-30T18:19:49-07:00",
+    "last_updated": "2026-11-30T20:06:33-07:00",
     "school_feed_synced": "2026-11-29T20:20:22-07:00",
     "school_feed_window": [
       "2026-11-28",
@@ -2374,7 +2374,7 @@
         {
           "name": "Geometry (Lam)",
           "short": "Geometry",
-          "pct": 91.23
+          "pct": 93.34
         },
         {
           "name": "Patriot Chorale (Washburn)",
@@ -2383,12 +2383,12 @@
         }
       ],
       "previous": {
-        "as_of": "2026-11-23",
+        "as_of": "2026-11-30",
         "courses": [
           {
             "name": "English 9 (Coleman)",
             "short": "English 9",
-            "pct": 81.97
+            "pct": 82.17
           },
           {
             "name": "D.E.A.R.",
@@ -2398,7 +2398,7 @@
           {
             "name": "History of the United States (Chancellor)",
             "short": "US History",
-            "pct": 90.03
+            "pct": 90.16
           },
           {
             "name": "Biology (Anderson)",
@@ -2418,7 +2418,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-11-30T18:19:48-07:00"
+      "checked_at": "2026-11-30T20:06:33-07:00"
     },
     "wyatt": {
       "connected": true,
@@ -2482,7 +2482,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-11-30T18:19:48-07:00"
+      "checked_at": "2026-11-30T20:06:33-07:00"
     },
     "tanner": {
       "connected": true,
@@ -2546,7 +2546,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-11-30T18:19:48-07:00",
+      "checked_at": "2026-11-30T20:06:33-07:00",
       "check_failed_at": "2026-11-07T21:07:35-07:00"
     }
   },
