@@ -27,6 +27,8 @@ import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from youth_skip import youth_skipped
+
 HERE = Path(__file__).resolve().parent
 RANGE_DAYS = 24
 DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
@@ -170,7 +172,7 @@ def youth_activities(m: Model) -> list[dict]:
     (and never duplicate a sheet title within 3 weeks). Each item gets a 'who' list of our boys."""
     y = m.data.get("youth", {}) or {}
     quorums = y.get("quorums") or {"luke": "teachers", "wyatt": "deacons"}
-    acts = [a for a in (y.get("activities") or []) if a.get("date")]
+    acts = [a for a in (y.get("activities") or []) if a.get("date") and not youth_skipped(a)]
     primary = [a for a in acts if a.get("source") != "site"]
     site = [a for a in acts if a.get("source") == "site"]
     pdates = {a["date"] for a in primary}

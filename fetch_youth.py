@@ -7,6 +7,7 @@ the first month sub-heading)
 * The ward Google Sheet (entered as source "sheet"/"manual") is the primary source. Site items are
   stored with source "site" and build.py only shows them on dates the sheet doesn't cover.
 * Each successful run replaces the previous "site" items; "sheet"/"manual" items are never touched.
+* youth_skip.YOUTH_SKIP drops known-stale site items (date + title regex) before they are stored.
 * If the page can't be fetched or nothing parses, the JSON is left unchanged and the script exits 2.
 
 Usage: python3 fetch_youth.py [--json data/dashboard.json] [--today YYYY-MM-DD] [--dry-run]
@@ -23,6 +24,8 @@ import time
 import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+from youth_skip import youth_skipped
 
 TZ = ZoneInfo("America/Denver")
 HERE = Path(__file__).resolve().parent
@@ -199,6 +202,7 @@ def main() -> int:
         return 2
     # keep only groups that involve our boys (Luke = Teachers, Wyatt = Deacons)
     items = [it for it in items if it["group"] in ("all_youth", "all_ym", "deacons", "teachers")]
+    items = [it for it in items if not youth_skipped(it)]
     if not items:
         print("[fetch_youth] WARNING: no youth activities parsed; keeping existing data", file=sys.stderr)
         return 2

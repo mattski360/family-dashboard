@@ -5,7 +5,7 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-01T20:05:03-07:00",
+    "last_updated": "2026-12-01T21:10:39-07:00",
     "school_feed_synced": "2026-11-29T20:20:22-07:00",
     "school_feed_window": [
       "2026-11-28",
@@ -986,19 +986,6 @@
       "hide_after": "2026-12-05",
       "priority": "normal",
       "done": false
-    },
-    {
-      "id": "todo-ward-xmas-youth",
-      "text": "Youth Ward Christmas Party Thu Dec 3",
-      "detail": "Replaces regular youth activity for all youth",
-      "who": [
-        "luke",
-        "wyatt"
-      ],
-      "due": "2026-12-03",
-      "hide_after": "2026-12-03",
-      "priority": "normal",
-      "done": false
     }
   ],
   "spiritual": {
@@ -1386,14 +1373,6 @@
         "date": "2026-12-03",
         "title": "Learn How to Gift",
         "group": "deacons",
-        "kind": "activity",
-        "source": "site"
-      },
-      {
-        "id": "yth-site-20261203-all-youth-ward-event-ward-christmas-part",
-        "date": "2026-12-03",
-        "title": "Ward Event: Ward Christmas Party",
-        "group": "all_youth",
         "kind": "activity",
         "source": "site"
       },
