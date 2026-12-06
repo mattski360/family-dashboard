@@ -5,14 +5,14 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-03T20:05:50-07:00",
-    "school_feed_synced": "2026-11-29T20:20:22-07:00",
+    "last_updated": "2026-12-05T21:00:45-07:00",
+    "school_feed_synced": "2026-12-05T21:00:42-07:00",
     "school_feed_window": [
-      "2026-11-28",
-      "2026-12-20"
+      "2026-12-04",
+      "2026-12-26"
     ],
     "later_days": 8,
-    "week_start": "2026-11-29",
+    "week_start": "2026-12-06",
     "motto": "We are Jensens, we are brave, we choose the right, and we always help others.",
     "prayer_rotation": {
       "anchor_sunday": "2026-10-04",
@@ -31,7 +31,8 @@
         "Adams Canyon",
         "Hill Aerospace Museum",
         "Manti Temple & Sanpete Heritage",
-        "Sundance Nordic Center"
+        "Sundance Nordic Center",
+        "Ogden Union Station Museums"
       ],
       "evening": [
         "Peaks Ice Arena Public Skate",
@@ -41,7 +42,8 @@
         "Movie & Meaning Night",
         "3-Minute Talk Night",
         "Draper Utah Temple Grounds",
-        "Campfire Foil Dinners"
+        "Campfire Foil Dinners",
+        "Momentum Lehi"
       ]
     }
   },
@@ -584,22 +586,6 @@
       "source": "family"
     },
     {
-      "id": "ahs-20261130-school-resumes",
-      "date": "2026-11-30",
-      "start": null,
-      "end": null,
-      "title": "School Resumes",
-      "note": "",
-      "who": [
-        "luke",
-        "tanner"
-      ],
-      "flag": null,
-      "priority": "high",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
       "id": "fam-20261130-matt-flight",
       "date": "2026-11-30",
       "end_date": null,
@@ -628,21 +614,6 @@
       "priority": "normal",
       "kind": "flight",
       "source": "family"
-    },
-    {
-      "id": "ahs-20261203-am-assembly-schedule-curricular-christma",
-      "date": "2026-12-03",
-      "start": "08:35",
-      "end": "09:20",
-      "title": "AM Assembly Schedule Curricular Christmas Choir Concert",
-      "note": "",
-      "who": [
-        "luke"
-      ],
-      "flag": null,
-      "priority": "low",
-      "kind": "school",
-      "source": "ahs_feed"
     },
     {
       "id": "ahs-20261204-k-5-spirit-apparel-day",
@@ -721,6 +692,21 @@
       "source": "ahs_feed"
     },
     {
+      "id": "fam-20261207-matt-flight",
+      "date": "2026-12-07",
+      "end_date": null,
+      "start": "09:59",
+      "end": null,
+      "title": "Matt flies Salt Lake → Albuquerque",
+      "note": "Work trip · lands 11:50 AM MT",
+      "who": [
+        "parents"
+      ],
+      "priority": "normal",
+      "kind": "flight",
+      "source": "family"
+    },
+    {
       "id": "ahs-20261207-grade-4-5-curricular-christmas-choral-co",
       "date": "2026-12-07",
       "start": "14:15",
@@ -766,6 +752,21 @@
       "source": "ahs_feed"
     },
     {
+      "id": "fam-20261209-matt-flight",
+      "date": "2026-12-09",
+      "end_date": null,
+      "start": "18:15",
+      "end": null,
+      "title": "Matt flies Albuquerque → Austin",
+      "note": "Work trip · lands 9:05 PM CT",
+      "who": [
+        "parents"
+      ],
+      "priority": "normal",
+      "kind": "flight",
+      "source": "family"
+    },
+    {
       "id": "ahs-20261210-choosing-light-assembly-2",
       "date": "2026-12-10",
       "start": "11:20",
@@ -779,6 +780,21 @@
       "priority": "low",
       "kind": "school",
       "source": "ahs_feed"
+    },
+    {
+      "id": "fam-20261211-matt-flight",
+      "date": "2026-12-11",
+      "end_date": null,
+      "start": "11:33",
+      "end": null,
+      "title": "Matt flies Austin → Salt Lake",
+      "note": "Home about 2:30 PM",
+      "who": [
+        "parents"
+      ],
+      "priority": "normal",
+      "kind": "flight",
+      "source": "family"
     },
     {
       "id": "ahs-20261215-on-a-7-period-schedule",
@@ -947,6 +963,102 @@
       "priority": "normal",
       "kind": "event",
       "source": "family"
+    },
+    {
+      "id": "ahs-20261221-christmas-holiday-break",
+      "date": "2026-12-21",
+      "start": null,
+      "end": null,
+      "title": "Christmas Holiday Break",
+      "note": "",
+      "who": [
+        "luke",
+        "tanner"
+      ],
+      "flag": "no_school",
+      "priority": "high",
+      "kind": "school",
+      "source": "ahs_feed"
+    },
+    {
+      "id": "ahs-20261222-christmas-holiday-break",
+      "date": "2026-12-22",
+      "start": null,
+      "end": null,
+      "title": "Christmas Holiday Break",
+      "note": "",
+      "who": [
+        "luke",
+        "tanner"
+      ],
+      "flag": "no_school",
+      "priority": "high",
+      "kind": "school",
+      "source": "ahs_feed"
+    },
+    {
+      "id": "ahs-20261223-christmas-holiday-break",
+      "date": "2026-12-23",
+      "start": null,
+      "end": null,
+      "title": "Christmas Holiday Break",
+      "note": "",
+      "who": [
+        "luke",
+        "tanner"
+      ],
+      "flag": "no_school",
+      "priority": "high",
+      "kind": "school",
+      "source": "ahs_feed"
+    },
+    {
+      "id": "ahs-20261223-term-2-grades-posted",
+      "date": "2026-12-23",
+      "start": null,
+      "end": null,
+      "title": "Term 2 grades posted",
+      "note": "",
+      "who": [
+        "luke",
+        "tanner"
+      ],
+      "flag": null,
+      "priority": "high",
+      "kind": "school",
+      "source": "ahs_feed"
+    },
+    {
+      "id": "ahs-20261224-christmas-holiday-break",
+      "date": "2026-12-24",
+      "start": null,
+      "end": null,
+      "title": "Christmas Holiday Break",
+      "note": "",
+      "who": [
+        "luke",
+        "tanner"
+      ],
+      "flag": "no_school",
+      "priority": "high",
+      "kind": "school",
+      "source": "ahs_feed"
+    },
+    {
+      "id": "ahs-20261225-christmas-holiday-break",
+      "date": "2026-12-25",
+      "start": null,
+      "end": null,
+      "title": "Christmas Holiday Break",
+      "note": "",
+      "who": [
+        "luke",
+        "tanner"
+      ],
+      "flag": "no_school",
+      "priority": "high",
+      "kind": "school",
+      "source": "ahs_feed"
     }
   ],
   "todos": [
@@ -986,170 +1098,201 @@
       "hide_after": "2026-12-05",
       "priority": "normal",
       "done": false
+    },
+    {
+      "id": "todo-matt-away-dec7",
+      "text": "Matt away on work travel Mon–Fri",
+      "detail": "Leaves Mon Dec 7 9:59 AM, home Fri Dec 11 ~2:30 PM — plan rides and dinners",
+      "who": [
+        "parents"
+      ],
+      "due": "2026-12-07",
+      "hide_after": "2026-12-11",
+      "priority": "normal",
+      "done": false
+    },
+    {
+      "id": "todo-wyatt-lehi-dec8",
+      "text": "Wyatt's Lehi campus days Tue & Thu",
+      "detail": "Pack lunch and wear the Canyon Grove shirt",
+      "who": [
+        "wyatt"
+      ],
+      "due": "2026-12-08",
+      "hide_after": "2026-12-10",
+      "priority": "normal",
+      "done": false
+    },
+    {
+      "id": "todo-tanner-choir-dec",
+      "text": "Tanner's Christmas choral concerts",
+      "detail": "Mon Dec 7 and Wed Dec 9, 2:15 PM (Grade 4–5)",
+      "who": [
+        "tanner",
+        "parents"
+      ],
+      "due": "2026-12-07",
+      "hide_after": "2026-12-09",
+      "priority": "normal",
+      "done": false
+    },
+    {
+      "id": "todo-ym-dec10",
+      "text": "Youth activity Thu Dec 10",
+      "detail": "Teachers: Cookoff Challenge (YM vs. YW) · Deacons: Minute to Win It — check ward chat for time",
+      "who": [
+        "luke",
+        "wyatt"
+      ],
+      "due": "2026-12-10",
+      "hide_after": "2026-12-10",
+      "priority": "normal",
+      "done": false
     }
   ],
   "spiritual": {
     "come_follow_me": {
       "status": "ready",
-      "week_of": "2026-11-30",
-      "lesson": 49,
-      "dates_label": "Nov 30–Dec 6",
-      "title": "“He Delighteth in Mercy”",
-      "reading": "Micah; Nahum; Habakkuk; Zephaniah",
-      "summary": "Micah, Nahum, Habakkuk, and Zephaniah foretold the fall of proud, wicked cities, but their words are also invitations to come unto Christ and be forgiven. The Lord doesn’t delight in condemning us; “he delighteth in mercy.”",
+      "week_of": "2026-12-07",
+      "lesson": 50,
+      "dates_label": "Dec 7–13",
+      "title": "“Holiness unto the Lord”",
+      "reading": "Haggai 1–2; Zechariah 1–4; 7–14",
+      "summary": "After decades of captivity, Israelites returned to Jerusalem to rebuild the temple. Haggai and Zechariah called them to put the Lord first and to engrave “Holiness unto the Lord” on every heart, and Zechariah pointed ahead to Jesus Christ the Messiah.",
       "questions": [
-        "What do Micah 6:6–8 suggest is important to the Lord as He evaluates your life?",
-        "Why is it important to know that the Lord is both powerful and merciful? (Nahum 1)",
-        "What inspires you to trust the Lord when you have unanswered questions? (Habakkuk 2:1–4)",
-        "How many ways can you complete: “Be glad and rejoice with all the heart” because …? (Zephaniah 3:14–20)"
+        "What is the Lord’s message to you in Haggai 1:5–7? How could you align your priorities with the Lord’s?",
+        "What does “holiness unto the Lord” mean to you, and how can you make holiness part of your daily life? (Zechariah 14:20)",
+        "What would it have been like to welcome Jesus into Jerusalem as in Zechariah 9:9–11? How can you welcome Him into your home?"
       ],
-      "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49?lang=eng",
+      "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50?lang=eng",
       "previous": {
-        "show_before": "2026-11-30",
-        "lesson": 48,
-        "dates_label": "Nov 23–29",
-        "title": "“Seek the Lord, and Ye Shall Live”",
-        "reading": "Amos; Obadiah; Jonah",
-        "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/48?lang=eng"
+        "show_before": "2026-12-07",
+        "lesson": 49,
+        "dates_label": "Nov 30–Dec 6",
+        "title": "“He Delighteth in Mercy”",
+        "reading": "Micah; Nahum; Habakkuk; Zephaniah",
+        "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49?lang=eng"
       },
       "featured_question": 0,
       "daily": [
         {
           "dow": "Mon",
-          "scripture": "Micah 6:8",
-          "quote": "what doth the Lord require of thee, but to do justly, and to love mercy, and to walk humbly with thy God",
-          "thought": "The Lord asks for kindness and humility. Who can you show mercy to today?"
+          "scripture": "Haggai 1:5",
+          "quote": "Consider your ways.",
+          "thought": "What takes most of your time? Pick one thing today that puts the Lord first."
         },
         {
           "dow": "Tue",
-          "scripture": "Micah 7:18",
-          "quote": "he delighteth in mercy",
-          "thought": "God loves to forgive. How does knowing that help you want to come back to Him?"
+          "scripture": "Haggai 2:4",
+          "quote": "be strong, all ye people of the land, saith the Lord, and work: for I am with you",
+          "thought": "Hard work feels lighter when the Lord is with us. What can you do with His help today?"
         },
         {
           "dow": "Wed",
-          "scripture": "Nahum 1:7",
-          "quote": "The Lord is good, a strong hold in the day of trouble",
-          "thought": "Jesus Christ is like a fortress for us. When have you felt His strength in a hard day?"
+          "scripture": "Zechariah 3:4",
+          "quote": "Behold, I have caused thine iniquity to pass from thee, and I will clothe thee with change of raiment.",
+          "thought": "Jesus can make us clean. Say a prayer of thanks for forgiveness tonight."
         },
         {
           "dow": "Thu",
-          "scripture": "Habakkuk 2:3",
-          "quote": "though it tarry, wait for it; because it will surely come",
-          "thought": "God keeps His promises, even when we have to wait. What are you patiently waiting for?"
+          "scripture": "Zechariah 8:16",
+          "quote": "Speak ye every man the truth to his neighbour",
+          "thought": "Be honest and kind today. Who needs to hear a truthful, kind word from you?"
         },
         {
           "dow": "Fri",
-          "scripture": "Habakkuk 3:18",
-          "quote": "I will rejoice in the Lord, I will joy in the God of my salvation",
-          "thought": "We can rejoice in Jesus Christ even when life is hard. What blessings can you list tonight?"
+          "scripture": "Zechariah 9:9",
+          "quote": "Behold, thy King cometh unto thee: he is just, and having salvation",
+          "thought": "Jesus is our promised King. How can you welcome Him into your home this weekend?"
         },
         {
           "dow": "Sat",
-          "scripture": "Zephaniah 3:17",
-          "quote": "he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing",
-          "thought": "The Lord rejoices over you! How does it feel to know He is glad you are His child?"
+          "scripture": "Zechariah 14:20",
+          "quote": "Holiness unto the Lord",
+          "thought": "Where can you see “Holiness to the Lord” on the temple? How can it be written on your heart?"
         },
         {
           "dow": "Sun",
-          "scripture": "Zephaniah 3:14",
-          "quote": "be glad and rejoice with all the heart",
-          "thought": "Finish the sentence: “I rejoice because …” Share one reason at dinner."
+          "scripture": "Haggai 2:9",
+          "quote": "in this place will I give peace, saith the Lord of hosts",
+          "thought": "The temple brings peace. Talk about a time you felt peace in the house of the Lord."
         }
       ],
       "daily_note": "Mon–Sun queue for the CFM week (week_of); the v3 dashboard shows the item whose dow matches the iPad's date. Replace on the Saturday refresh.",
       "deep_dive": {
         "_comment": "Tap-to-open study popup (live landscape). Filled on the Saturday refresh from the official lesson page for week_of. Quotes must be copied verbatim (KJV / manual). See README 'Study popups'.",
-        "week_of": "2026-11-30",
-        "intro": "Micah, Nahum, Habakkuk, and Zephaniah warned that proud, wicked cities like Nineveh, Babylon, and Jerusalem would fall. But they were also prophets of deliverance: every warning comes with an invitation to come unto Christ and be forgiven. The Lord does not delight in condemning us; He delights in mercy.",
+        "week_of": "2026-12-07",
+        "intro": "After decades of captivity, a group of Israelites returned to Jerusalem. Haggai encouraged them to finish rebuilding the temple, and Zechariah taught that rebuilding a holy people means “Holiness unto the Lord” must be engraved not just on a temple wall but on every heart.",
         "scripture_blocks": [
           {
-            "ref": "Micah 5–7",
-            "about": "What the Lord requires, and a God who delights in mercy"
+            "ref": "Haggai 1–2",
+            "about": "Consider your ways and put the Lord’s house first"
           },
           {
-            "ref": "Nahum 1",
-            "about": "The Lord is both powerful and merciful"
+            "ref": "Zechariah 1–4",
+            "about": "Visions of cleansing and being made holy"
           },
           {
-            "ref": "Habakkuk 1–3",
-            "about": "Trusting the Lord’s will and timing"
-          },
-          {
-            "ref": "Zephaniah 1–3",
-            "about": "Seek the Lord; He will rejoice over His people"
+            "ref": "Zechariah 7–14",
+            "about": "Holiness, and prophecies of the coming Messiah"
           }
         ],
         "principles": [
           {
-            "emoji": "⚖️",
-            "title": "“What doth the Lord require of thee?”",
-            "ref": "Micah 6:1–8",
-            "explain": "The Lord cares about how we treat others and how humble we are, more than about big offerings. Do right, love kindness, and walk humbly with God."
+            "emoji": "🏛️",
+            "title": "“Consider your ways.”",
+            "ref": "Haggai 1; 2:1–9",
+            "explain": "The Israelites got busy with their own homes and left the temple unfinished. The Lord invites us to look at our priorities and put Him first."
           },
           {
-            "emoji": "🏰",
-            "title": "The Lord is both powerful and merciful.",
-            "ref": "Nahum 1",
-            "explain": "Nahum showed God’s great power and also His goodness. Knowing both helps us respect Him and trust Him as a safe place in hard times."
+            "emoji": "✨",
+            "title": "The Lord can make me holy.",
+            "ref": "Zechariah 1–3; 7–8; 14",
+            "explain": "God invites us to become more holy. “Holiness unto the Lord” belongs on temples, but also on everyday life and on our hearts."
           },
           {
-            "emoji": "⏳",
-            "title": "I can trust the Lord’s will and His timing.",
-            "ref": "Habakkuk 1–3",
-            "explain": "Even prophets ask “why?” Habakkuk asked honest questions, then chose to wait and to rejoice in the Lord. Spiritual answers take time and can’t be forced."
+            "emoji": "👑",
+            "title": "Jesus Christ is the promised Messiah.",
+            "ref": "Zechariah 9:9–11; 11:12–13; 12:10; 13:6–7; 14:1–9",
+            "explain": "Zechariah told about Jesus’s ministry hundreds of years early, like riding into Jerusalem as King. Seeing the prophecies come true builds our faith."
           },
           {
-            "emoji": "🌿",
-            "title": "“Seek ye the Lord, all ye meek of the earth.”",
-            "ref": "Zephaniah 1–3",
-            "explain": "Zephaniah showed the attitudes that led to destruction and the traits of people God preserves, like meekness and seeking righteousness."
-          },
-          {
-            "emoji": "🎶",
-            "title": "The Lord will rejoice with His people in Zion.",
-            "ref": "Zephaniah 3:14–20",
-            "explain": "God doesn’t just forgive us; He rejoices over us. We can be glad and rejoice with all the heart because of Jesus Christ."
+            "emoji": "👕",
+            "title": "Making and keeping covenants can help me be more like Heavenly Father and Jesus Christ.",
+            "ref": "Zechariah 3:1–7",
+            "explain": "Zechariah saw a man in filthy clothes given clean clothes. That’s like how Jesus cleans us from sin, and how baptism and covenants help us walk in God’s ways."
           }
         ],
         "key_verses": [
           {
-            "ref": "Micah 6:8",
-            "text": "He hath shewed thee, O man, what is good; and what doth the Lord require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?"
+            "ref": "Haggai 2:4",
+            "text": "Yet now be strong, O Zerubbabel, saith the Lord; and be strong, O Joshua, son of Josedech, the high priest; and be strong, all ye people of the land, saith the Lord, and work: for I am with you, saith the Lord of hosts:"
           },
           {
-            "ref": "Micah 7:18",
-            "text": "Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy."
+            "ref": "Zechariah 9:9",
+            "text": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass."
           },
           {
-            "ref": "Nahum 1:7",
-            "text": "The Lord is good, a strong hold in the day of trouble; and he knoweth them that trust in him."
-          },
-          {
-            "ref": "Habakkuk 2:3",
-            "text": "For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry."
-          },
-          {
-            "ref": "Zephaniah 3:17",
-            "text": "The Lord thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing."
+            "ref": "Zechariah 14:20",
+            "text": "In that day shall there be upon the bells of the horses, Holiness unto the Lord; and the pots in the Lord’s house shall be like the bowls before the altar."
           }
         ],
         "quote": {
-          "text": "“he delighteth in mercy” (Micah 7:18). This was the Lord’s way anciently, and it is His way today.",
-          "by": "Come, Follow Me—For Home and Church: Old Testament 2026, Nov. 30–Dec. 6"
+          "text": "“Be strong, all ye people of the land, saith the Lord, and work: for I am with you, … fear ye not.”",
+          "by": "Come, Follow Me—For Home and Church: Old Testament 2026, Dec. 7–13 (Haggai 2:4–5)"
         },
         "questions": [
-          "What do Micah 6:6–8 suggest is important to the Lord as He evaluates your life?",
-          "Why is it important to know that the Lord is both powerful and merciful? (Nahum 1)",
-          "What similar questions do people ask about God today? What inspires you to trust Him with unanswered questions? (Habakkuk 2:1–4)",
-          "What blessings has God given you? How would you feel about the others if you lost the temporal ones? (Habakkuk 3:17–19)",
-          "How many ways can you complete: “Be glad and rejoice with all the heart” because …? (Zephaniah 3:14–20)"
+          "What is the Lord’s message to you in Haggai 1:5–7? How could you align your priorities with the Lord’s?",
+          "When have you been blessed for putting God first in your life?",
+          "What does “holiness unto the Lord” mean to you? How can you make holiness part of your daily life?",
+          "What would it have been like to be among the people welcoming Jesus into Jerusalem (Zechariah 9:9–11)? How can you welcome Him into your life and home?",
+          "Why do we wear white at baptism, and what do the clean clothes in Zechariah 3 teach?"
         ],
         "activity": {
-          "title": "Wait for it",
-          "steps": "Talk about things that are good only after we wait, like fruit that ripens or dough that bakes. What happens if we try them too soon? Read Habakkuk 2:3 and think of things God has promised. After each one, say together, “Wait for it; because it will surely come.” Bonus: sing a joyful hymn and talk about the joy you find in the gospel (Zephaniah 3:14–20)."
+          "title": "Consider your ways",
+          "steps": "Read Haggai 1:2–5 and have each child pick a phrase from verse 6 to draw while others guess it. Then make a list of things we do in a typical day, including things the Lord has asked us to do. “Consider your ways” by circling what the Lord might say are the most important, and talk about how to make time for them."
         },
-        "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49?lang=eng"
+        "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50?lang=eng"
       }
     },
     "strength_of_youth": {
@@ -1276,7 +1419,7 @@
     "source": "H43 YW + YM Activities 2025 (Google Sheet, 2026 tab)",
     "source_url": "",
     "fallback_source_url": "https://www.highland43.org/wardannouncements",
-    "site_synced": "2026-11-29T20:20:23-07:00",
+    "site_synced": "2026-12-05T21:00:42-07:00",
     "note": "From the ward youth activities sheet; times/locations usually come by ward email/WhatsApp.",
     "youth_night": "Thu",
     "quorums": {
@@ -1353,22 +1496,6 @@
         "source": "sheet"
       },
       {
-        "id": "yth-site-20261119-teachers-temple-trip",
-        "date": "2026-11-19",
-        "title": "Temple Trip",
-        "group": "teachers",
-        "kind": "activity",
-        "source": "site"
-      },
-      {
-        "id": "yth-site-20261126-all-youth-thanksgiving-no-activity",
-        "date": "2026-11-26",
-        "title": "Thanksgiving — No Activity",
-        "group": "all_youth",
-        "kind": "none",
-        "source": "site"
-      },
-      {
         "id": "yth-site-20261203-deacons-learn-how-to-gift",
         "date": "2026-12-03",
         "title": "Learn How to Gift",
@@ -1430,7 +1557,7 @@
     "byu": {
       "team": "BYU Cougars",
       "source": {
-        "football": "byucougars.com schedule page, results from ESPN site API (team 252)",
+        "football": "ESPN site API team schedule (team 252)",
         "mbb": "byucougars.com schedule page, results from ESPN site API (team 252)"
       },
       "seasons": {
@@ -1439,7 +1566,7 @@
       },
       "games": [
         {
-          "id": "byu-football-2026-09-05-utah-tech",
+          "id": "byu-football-401856775",
           "sport": "football",
           "date": "2026-09-05",
           "start": "18:00",
@@ -1449,51 +1576,57 @@
           "tv_all": [
             "ESPN+"
           ],
-          "venue": null,
+          "venue": "LaVell Edwards Stadium",
           "note": null,
-          "result": "W 63-7",
-          "espn_id": "401856775",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-09-06T00:00Z",
+          "espn_id": "401856775",
+          "completed": true,
+          "result": "W 63-7"
         },
         {
-          "id": "byu-football-2026-09-12-arizona",
+          "id": "byu-football-401856810",
           "sport": "football",
           "date": "2026-09-12",
           "start": "13:30",
           "opponent": "Arizona",
           "home_away": "home",
-          "tv": "FOX",
+          "tv": "Fox",
           "tv_all": [
-            "FOX"
+            "Fox"
           ],
-          "venue": null,
+          "venue": "LaVell Edwards Stadium",
           "note": null,
-          "result": "W 28-17",
-          "espn_id": "401856810",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-09-12T19:30Z",
+          "espn_id": "401856810",
+          "completed": true,
+          "result": "W 28-17"
         },
         {
-          "id": "byu-football-2026-09-19-colorado-state",
+          "id": "byu-football-401856795",
           "sport": "football",
           "date": "2026-09-19",
-          "start": "17:30",
+          "start": "18:15",
           "opponent": "Colorado State",
           "home_away": "away",
           "tv": "CBS",
           "tv_all": [
             "CBS"
           ],
-          "venue": null,
+          "venue": "Canvas Stadium",
           "note": null,
-          "result": "W 41-23",
-          "espn_id": "401856795",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-09-20T00:15Z",
+          "espn_id": "401856795",
+          "completed": true,
+          "result": "W 41-23"
         },
         {
-          "id": "byu-football-2026-10-03-tcu",
+          "id": "byu-football-401856818",
           "sport": "football",
           "date": "2026-10-03",
           "start": "17:00",
@@ -1504,30 +1637,34 @@
             "ESPN",
             "Disney+"
           ],
-          "venue": null,
+          "venue": "Amon G. Carter Stadium",
           "note": null,
-          "result": "W 17-10",
-          "espn_id": "401856818",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-10-03T23:00Z",
+          "espn_id": "401856818",
+          "completed": true,
+          "result": "W 17-10"
         },
         {
-          "id": "byu-football-2026-10-09-iowa-state",
+          "id": "byu-football-401856826",
           "sport": "football",
           "date": "2026-10-09",
-          "start": "20:15",
+          "start": "20:30",
           "opponent": "Iowa State",
           "home_away": "home",
           "tv": "ESPN",
           "tv_all": [
             "ESPN"
           ],
-          "venue": null,
+          "venue": "LaVell Edwards Stadium",
           "note": null,
-          "result": "W 24-10",
-          "espn_id": "401856826",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-10-10T02:30Z",
+          "espn_id": "401856826",
+          "completed": true,
+          "result": "W 24-10"
         },
         {
           "id": "byu-mbb-2026-10-16-nebraska",
@@ -1543,7 +1680,7 @@
           "result": "W 72-61"
         },
         {
-          "id": "byu-football-2026-10-17-notre-dame",
+          "id": "byu-football-401856809",
           "sport": "football",
           "date": "2026-10-17",
           "start": "17:30",
@@ -1553,30 +1690,34 @@
           "tv_all": [
             "ABC"
           ],
-          "venue": null,
+          "venue": "LaVell Edwards Stadium",
           "note": null,
-          "result": "W 28-24",
-          "espn_id": "401856809",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-10-17T23:30Z",
+          "espn_id": "401856809",
+          "completed": true,
+          "result": "W 28-24"
         },
         {
-          "id": "byu-football-2026-10-24-ucf",
+          "id": "byu-football-401856835",
           "sport": "football",
           "date": "2026-10-24",
           "start": "13:30",
           "opponent": "UCF",
           "home_away": "away",
-          "tv": "FOX",
+          "tv": "Fox",
           "tv_all": [
-            "FOX"
+            "Fox"
           ],
-          "venue": null,
+          "venue": "Acrisure Bounce House",
           "note": null,
-          "result": "L 31-39",
-          "espn_id": "401856835",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-10-24T19:30Z",
+          "espn_id": "401856835",
+          "completed": true,
+          "result": "L 31-39"
         },
         {
           "id": "byu-mbb-2026-10-24-unlv",
@@ -1594,22 +1735,24 @@
           "result": "W 89-77"
         },
         {
-          "id": "byu-football-2026-10-31-arizona-state",
+          "id": "byu-football-401856843",
           "sport": "football",
           "date": "2026-10-31",
           "start": "13:30",
           "opponent": "Arizona State",
           "home_away": "home",
-          "tv": "FOX",
+          "tv": "Fox",
           "tv_all": [
-            "FOX"
+            "Fox"
           ],
-          "venue": null,
+          "venue": "LaVell Edwards Stadium",
           "note": null,
-          "result": "W 27-20",
-          "espn_id": "401856843",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-10-31T19:30Z",
+          "espn_id": "401856843",
+          "completed": true,
+          "result": "W 27-20"
         },
         {
           "id": "byu-mbb-2026-11-02-ohio-state",
@@ -1648,7 +1791,7 @@
           "completed": true
         },
         {
-          "id": "byu-football-2026-11-07-utah",
+          "id": "byu-football-401856849",
           "sport": "football",
           "date": "2026-11-07",
           "start": "10:00",
@@ -1658,12 +1801,14 @@
           "tv_all": [
             "ABC"
           ],
-          "venue": null,
+          "venue": "Rice-Eccles Stadium",
           "note": null,
-          "result": "L 20-28",
-          "espn_id": "401856849",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-11-07T17:00Z",
+          "espn_id": "401856849",
+          "completed": true,
+          "result": "L 20-28"
         },
         {
           "id": "byu-mbb-2026-11-10-queens",
@@ -1702,22 +1847,24 @@
           "completed": true
         },
         {
-          "id": "byu-football-2026-11-14-baylor",
+          "id": "byu-football-401856858",
           "sport": "football",
           "date": "2026-11-14",
           "start": "17:00",
           "opponent": "Baylor",
           "home_away": "home",
-          "tv": "FOX",
+          "tv": "Fox",
           "tv_all": [
-            "FOX"
+            "Fox"
           ],
-          "venue": null,
+          "venue": "LaVell Edwards Stadium",
           "note": null,
-          "result": "W 28-7",
-          "espn_id": "401856858",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-11-15T00:00Z",
+          "espn_id": "401856858",
+          "completed": true,
+          "result": "W 28-7"
         },
         {
           "id": "byu-mbb-2026-11-18-northern-colorado",
@@ -1738,7 +1885,7 @@
           "completed": true
         },
         {
-          "id": "byu-football-2026-11-21-kansas",
+          "id": "byu-football-401856866",
           "sport": "football",
           "date": "2026-11-21",
           "start": "10:00",
@@ -1748,12 +1895,14 @@
           "tv_all": [
             "ABC"
           ],
-          "venue": null,
+          "venue": "David Booth Kansas Memorial Stadium",
           "note": null,
-          "result": "W 31-29",
-          "espn_id": "401856866",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-11-21T17:00Z",
+          "espn_id": "401856866",
+          "completed": true,
+          "result": "W 31-29"
         },
         {
           "id": "byu-mbb-2026-11-23-washington",
@@ -1810,22 +1959,24 @@
           "completed": true
         },
         {
-          "id": "byu-football-2026-11-28-cincinnati",
+          "id": "byu-football-401856876",
           "sport": "football",
           "date": "2026-11-28",
           "start": "13:30",
           "opponent": "Cincinnati",
           "home_away": "home",
-          "tv": "FOX",
+          "tv": "Fox",
           "tv_all": [
-            "FOX"
+            "Fox"
           ],
-          "venue": null,
+          "venue": "LaVell Edwards Stadium",
           "note": null,
-          "result": "W 42-10",
-          "espn_id": "401856876",
+          "postseason": false,
           "status": "STATUS_FINAL",
-          "completed": true
+          "espn_utc": "2026-11-28T20:30Z",
+          "espn_id": "401856876",
+          "completed": true,
+          "result": "W 42-10"
         },
         {
           "id": "byu-mbb-2026-12-05-northwestern",
@@ -1840,9 +1991,10 @@
           ],
           "venue": null,
           "note": null,
+          "result": "W 91-57",
           "espn_id": "401920738",
-          "status": "STATUS_SCHEDULED",
-          "completed": false
+          "status": "STATUS_FINAL",
+          "completed": true
         },
         {
           "id": "byu-mbb-2026-12-09-utah-state",
@@ -1979,7 +2131,7 @@
           "espn_id": "401922788",
           "status": "STATUS_SCHEDULED",
           "completed": false,
-          "opp_rank": 12,
+          "opp_rank": 10,
           "opp_rank_poll": "AP"
         },
         {
@@ -1998,7 +2150,7 @@
           "espn_id": "401922794",
           "status": "STATUS_SCHEDULED",
           "completed": false,
-          "opp_rank": 8,
+          "opp_rank": 6,
           "opp_rank_poll": "AP"
         },
         {
@@ -2183,7 +2335,7 @@
           "espn_id": "401920526",
           "status": "STATUS_SCHEDULED",
           "completed": false,
-          "opp_rank": 8,
+          "opp_rank": 6,
           "opp_rank_poll": "AP"
         },
         {
@@ -2236,11 +2388,11 @@
           "espn_id": "401921746",
           "status": "STATUS_SCHEDULED",
           "completed": false,
-          "opp_rank": 5,
+          "opp_rank": 9,
           "opp_rank_poll": "AP"
         }
       ],
-      "updated": "2026-11-29T20:20:32-07:00",
+      "updated": "2026-12-05T21:00:45-07:00",
       "summary": {
         "football": {
           "record": "10-2",
@@ -2260,12 +2412,17 @@
             },
             {
               "poll": "CFP",
-              "rank": 10,
-              "as_of": "2026-11-24",
-              "week": "2026 NCAA Football Rankings - CFP Rankings Week 13"
+              "rank": 8,
+              "as_of": "2026-12-01",
+              "week": "2026 NCAA Football Rankings - CFP Rankings Week 14"
             }
           ],
           "polls_checked": [
+            {
+              "poll": "CFP",
+              "as_of": "2026-12-01",
+              "week": "2026 NCAA Football Rankings - CFP Rankings Week 14"
+            },
             {
               "poll": "AP",
               "as_of": "2026-11-29",
@@ -2275,45 +2432,40 @@
               "poll": "Coaches",
               "as_of": "2026-11-29",
               "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 14"
-            },
-            {
-              "poll": "CFP",
-              "as_of": "2026-11-24",
-              "week": "2026 NCAA Football Rankings - CFP Rankings Week 13"
             }
           ],
-          "checked": "2026-11-29T20:20:31-07:00"
+          "checked": "2026-12-05T21:00:45-07:00"
         },
         "mbb": {
-          "record": "7-1",
+          "record": "8-1",
           "standing": "1st in Big 12",
           "polls": [
             {
               "poll": "AP",
-              "rank": 19,
-              "as_of": "2026-11-23",
-              "week": "2027 NCAA Basketball Rankings - AP Top 25 Week 4"
+              "rank": 21,
+              "as_of": "2026-11-30",
+              "week": "2027 NCAA Basketball Rankings - AP Top 25 Week 5"
             },
             {
               "poll": "Coaches",
               "rank": 21,
-              "as_of": "2026-11-23",
-              "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 4"
+              "as_of": "2026-11-30",
+              "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 5"
             }
           ],
           "polls_checked": [
             {
               "poll": "AP",
-              "as_of": "2026-11-23",
-              "week": "2027 NCAA Basketball Rankings - AP Top 25 Week 4"
+              "as_of": "2026-11-30",
+              "week": "2027 NCAA Basketball Rankings - AP Top 25 Week 5"
             },
             {
               "poll": "Coaches",
-              "as_of": "2026-11-23",
-              "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 4"
+              "as_of": "2026-11-30",
+              "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 5"
             }
           ],
-          "checked": "2026-11-29T20:20:32-07:00"
+          "checked": "2026-12-05T21:00:45-07:00"
         }
       },
       "fight_song": {
@@ -2541,28 +2693,28 @@
   },
   "adventures": {
     "this_week": {
-      "week_start": "2026-11-29",
+      "week_start": "2026-12-06",
       "weekend": {
-        "#": "68",
-        "Name": "Sundance Nordic Center",
-        "Description": "Cross-country ski and snowshoe groomed trails",
-        "Location": "Sundance",
-        "Drive Time from Highland": "45 min",
-        "Best Season(s)": "Dec-Mar",
-        "Cost Tier": "$$",
-        "Category": "Winter",
-        "Reservation / Fee / Notes": "Rentals and lessons available"
-      },
-      "evening": {
-        "#": "75",
-        "Name": "Campfire Foil Dinners",
-        "Description": "Backyard fire pit foil packets and s'mores",
-        "Location": "Home",
-        "Drive Time from Highland": "Home",
+        "#": "78",
+        "Name": "Ogden Union Station Museums",
+        "Description": "Utah State Railroad Museum and Browning firearms collection",
+        "Location": "Ogden",
+        "Drive Time from Highland": "1 hr 10 min",
         "Best Season(s)": "Year-round",
         "Cost Tier": "$",
-        "Category": "At-Home Cooking",
-        "Reservation / Fee / Notes": "Practice for camping trips"
+        "Category": "Museum & Science",
+        "Reservation / Fee / Notes": "Combine with Waterfall Canyon"
+      },
+      "evening": {
+        "#": "35",
+        "Name": "Momentum Lehi",
+        "Description": "Climbing gym with auto-belays and kids' area",
+        "Location": "Lehi",
+        "Drive Time from Highland": "15 min",
+        "Best Season(s)": "Year-round",
+        "Cost Tier": "$$",
+        "Category": "Indoor Fun",
+        "Reservation / Fee / Notes": "Intro belay class for Luke"
       }
     }
   },
