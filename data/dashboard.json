@@ -5,11 +5,11 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-06T20:11:28-07:00",
-    "school_feed_synced": "2026-12-05T21:00:42-07:00",
+    "last_updated": "2026-12-06T20:25:00-07:00",
+    "school_feed_synced": "2026-12-06T20:23:30-07:00",
     "school_feed_window": [
-      "2026-12-04",
-      "2026-12-26"
+      "2026-12-05",
+      "2026-12-27"
     ],
     "later_days": 8,
     "week_start": "2026-12-06",
@@ -616,21 +616,6 @@
       "source": "family"
     },
     {
-      "id": "ahs-20261204-k-5-spirit-apparel-day",
-      "date": "2026-12-04",
-      "start": null,
-      "end": null,
-      "title": "K-5 Spirit Apparel Day",
-      "note": "",
-      "who": [
-        "tanner"
-      ],
-      "flag": null,
-      "priority": "low",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
       "id": "fam-20261204-matt-flight",
       "date": "2026-12-04",
       "end_date": null,
@@ -644,37 +629,6 @@
       "priority": "normal",
       "kind": "flight",
       "source": "family"
-    },
-    {
-      "id": "ahs-20261204-curricular-christmas-choral-concert",
-      "date": "2026-12-04",
-      "start": "17:00",
-      "end": "18:30",
-      "title": "Curricular Christmas Choral Concert",
-      "note": "",
-      "who": [
-        "luke"
-      ],
-      "flag": null,
-      "priority": "normal",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
-      "id": "ahs-20261204-art-show",
-      "date": "2026-12-04",
-      "start": "18:30",
-      "end": "20:00",
-      "title": "Art Show",
-      "note": "",
-      "who": [
-        "luke",
-        "tanner"
-      ],
-      "flag": null,
-      "priority": "normal",
-      "kind": "school",
-      "source": "ahs_feed"
     },
     {
       "id": "ahs-20261205-choirs-sing-at-temple-square",
@@ -1419,7 +1373,7 @@
     "source": "H43 YW + YM Activities 2025 (Google Sheet, 2026 tab)",
     "source_url": "",
     "fallback_source_url": "https://www.highland43.org/wardannouncements",
-    "site_synced": "2026-12-05T21:00:42-07:00",
+    "site_synced": "2026-12-06T20:23:31-07:00",
     "note": "From the ward youth activities sheet; times/locations usually come by ward email/WhatsApp.",
     "youth_night": "Thu",
     "quorums": {
@@ -1765,12 +1719,13 @@
           "tv_all": [
             "FS1"
           ],
-          "venue": null,
-          "note": null,
+          "venue": "Delta Center",
+          "note": "Bad Boy Mowers Series",
           "result": "W 94-83",
           "espn_id": "401916313",
           "status": "STATUS_FINAL",
-          "completed": true
+          "completed": true,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2026-11-06-omaha",
@@ -1783,12 +1738,13 @@
           "tv_all": [
             "ESPN+"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "result": "W 108-67",
           "espn_id": "401921739",
           "status": "STATUS_FINAL",
-          "completed": true
+          "completed": true,
+          "postseason": false
         },
         {
           "id": "byu-football-401856849",
@@ -1821,12 +1777,13 @@
           "tv_all": [
             "ESPN+"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "result": "W 98-82",
           "espn_id": "401921740",
           "status": "STATUS_FINAL",
-          "completed": true
+          "completed": true,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2026-11-12-montana-state",
@@ -1839,12 +1796,13 @@
           "tv_all": [
             "ESPN+"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "result": "W 86-71",
           "espn_id": "401921741",
           "status": "STATUS_FINAL",
-          "completed": true
+          "completed": true,
+          "postseason": false
         },
         {
           "id": "byu-football-401856858",
@@ -1877,12 +1835,13 @@
           "tv_all": [
             "ESPN+"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "result": "W 98-54",
           "espn_id": "401921742",
           "status": "STATUS_FINAL",
-          "completed": true
+          "completed": true,
+          "postseason": false
         },
         {
           "id": "byu-football-401856866",
@@ -1915,12 +1874,13 @@
           "tv_all": [
             "ESPN2"
           ],
-          "venue": null,
-          "note": null,
+          "venue": "Lahaina Civic Center",
+          "note": "Southwest Maui Invitational",
           "result": "W 83-77",
           "espn_id": "401921708",
           "status": "STATUS_FINAL",
-          "completed": true
+          "completed": true,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2026-11-24-ole-miss",
@@ -1933,12 +1893,13 @@
           "tv_all": [
             "ESPN2"
           ],
-          "venue": null,
-          "note": null,
+          "venue": "Lahaina Civic Center",
+          "note": "Southwest Maui Invitational",
           "result": "L 63-73",
           "espn_id": "401921709",
           "status": "STATUS_FINAL",
-          "completed": true
+          "completed": true,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2026-11-25-providence",
@@ -1951,12 +1912,13 @@
           "tv_all": [
             "ESPN2"
           ],
-          "venue": null,
-          "note": null,
+          "venue": "Lahaina Civic Center",
+          "note": "Southwest Maui Invitational - Third Place Game",
           "result": "W 85-82",
           "espn_id": "401921716",
           "status": "STATUS_FINAL",
-          "completed": true
+          "completed": true,
+          "postseason": false
         },
         {
           "id": "byu-football-401856876",
@@ -1989,12 +1951,13 @@
           "tv_all": [
             "Peacock"
           ],
-          "venue": null,
-          "note": null,
+          "venue": "Delta Center",
+          "note": "Bad Boy Mowers Series",
           "result": "W 91-57",
           "espn_id": "401920738",
           "status": "STATUS_FINAL",
-          "completed": true
+          "completed": true,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2026-12-09-utah-state",
@@ -2007,11 +1970,12 @@
           "tv_all": [
             "FS1"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401921743",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2026-12-12-cal-state-fullerton",
@@ -2024,11 +1988,12 @@
           "tv_all": [
             "CBS Sports Network"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401920162",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2026-12-15-weber-state",
@@ -2041,11 +2006,33 @@
           "tv_all": [
             "ESPN+"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401921744",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
+        },
+        {
+          "id": "byu-football-401874295",
+          "sport": "football",
+          "date": "2026-12-18",
+          "start": "18:00",
+          "opponent": "Indiana",
+          "home_away": "home",
+          "tv": "ESPN",
+          "tv_all": [
+            "ESPN"
+          ],
+          "venue": "LaVell Edwards Stadium",
+          "note": "College Football Playoff First Round Game",
+          "postseason": true,
+          "status": "STATUS_SCHEDULED",
+          "espn_utc": "2026-12-19T01:00Z",
+          "espn_id": "401874295",
+          "completed": false,
+          "opp_rank": 9,
+          "opp_rank_poll": "CFP"
         },
         {
           "id": "byu-mbb-2026-12-19-san-diego-state",
@@ -2058,11 +2045,12 @@
           "tv_all": [
             "USA Net"
           ],
-          "venue": null,
-          "note": null,
+          "venue": "Acrisure Arena",
+          "note": "Acrisure Series",
           "espn_id": "401921677",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2026-12-22-la-salle",
@@ -2075,11 +2063,12 @@
           "tv_all": [
             "ESPN+"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401921745",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-01-02-arizona-state",
@@ -2092,11 +2081,12 @@
           "tv_all": [
             "ESPN2"
           ],
-          "venue": null,
+          "venue": "Desert Financial Arena",
           "note": null,
           "espn_id": "401922770",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-01-06-cincinnati",
@@ -2109,11 +2099,12 @@
           "tv_all": [
             "FS1"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401922783",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-01-09-kansas",
@@ -2126,11 +2117,12 @@
           "tv_all": [
             "ESPN"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401922788",
           "status": "STATUS_SCHEDULED",
           "completed": false,
+          "postseason": false,
           "opp_rank": 10,
           "opp_rank_poll": "AP"
         },
@@ -2145,11 +2137,12 @@
           "tv_all": [
             "ESPN"
           ],
-          "venue": null,
+          "venue": "McKale Center at ALKEME Arena",
           "note": null,
           "espn_id": "401922794",
           "status": "STATUS_SCHEDULED",
           "completed": false,
+          "postseason": false,
           "opp_rank": 6,
           "opp_rank_poll": "AP"
         },
@@ -2164,11 +2157,12 @@
           "tv_all": [
             "TNT"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401922808",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-01-20-iowa-state",
@@ -2181,11 +2175,12 @@
           "tv_all": [
             "FS1"
           ],
-          "venue": null,
+          "venue": "Hilton Coliseum",
           "note": null,
           "espn_id": "401922814",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-01-23-west-virginia",
@@ -2196,11 +2191,12 @@
           "home_away": "home",
           "tv": null,
           "tv_all": [],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401922822",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-01-27-tcu",
@@ -2211,11 +2207,12 @@
           "home_away": "away",
           "tv": null,
           "tv_all": [],
-          "venue": null,
+          "venue": "Schollmaier Arena",
           "note": null,
           "espn_id": "401922825",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-01-30-houston",
@@ -2226,11 +2223,12 @@
           "home_away": "away",
           "tv": null,
           "tv_all": [],
-          "venue": null,
+          "venue": "Fertitta Center",
           "note": null,
           "espn_id": "401922695",
           "status": "STATUS_SCHEDULED",
           "completed": false,
+          "postseason": false,
           "opp_rank": 1,
           "opp_rank_poll": "AP"
         },
@@ -2245,11 +2243,12 @@
           "tv_all": [
             "FS1"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401922701",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-02-06-utah",
@@ -2262,11 +2261,12 @@
           "tv_all": [
             "ESPN2"
           ],
-          "venue": null,
+          "venue": "Jon M. Huntsman Center",
           "note": null,
           "espn_id": "401922706",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-02-13-kansas-state",
@@ -2279,11 +2279,12 @@
           "tv_all": [
             "FOX"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401922723",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-02-17-colorado",
@@ -2296,11 +2297,12 @@
           "tv_all": [
             "Peacock"
           ],
-          "venue": null,
+          "venue": "CU Events Center",
           "note": null,
           "espn_id": "401922733",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-02-20-tcu",
@@ -2313,11 +2315,12 @@
           "tv_all": [
             "ESPN2"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401922738",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-02-22-arizona",
@@ -2330,11 +2333,12 @@
           "tv_all": [
             "ESPN"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401920526",
           "status": "STATUS_SCHEDULED",
           "completed": false,
+          "postseason": false,
           "opp_rank": 6,
           "opp_rank_poll": "AP"
         },
@@ -2349,11 +2353,12 @@
           "tv_all": [
             "ESPN2"
           ],
-          "venue": null,
+          "venue": "Addition Financial Arena",
           "note": null,
           "espn_id": "401922751",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-03-02-oklahoma-state",
@@ -2366,11 +2371,12 @@
           "tv_all": [
             "ESPN2"
           ],
-          "venue": null,
+          "venue": "Marriott Center",
           "note": null,
           "espn_id": "401922757",
           "status": "STATUS_SCHEDULED",
-          "completed": false
+          "completed": false,
+          "postseason": false
         },
         {
           "id": "byu-mbb-2027-03-05-texas-tech",
@@ -2383,16 +2389,17 @@
           "tv_all": [
             "FS1"
           ],
-          "venue": null,
+          "venue": "United Supermarkets Arena",
           "note": null,
           "espn_id": "401921746",
           "status": "STATUS_SCHEDULED",
           "completed": false,
+          "postseason": false,
           "opp_rank": 9,
           "opp_rank_poll": "AP"
         }
       ],
-      "updated": "2026-12-05T21:00:45-07:00",
+      "updated": "2026-12-06T20:24:45-07:00",
       "summary": {
         "football": {
           "record": "10-2",
@@ -2400,41 +2407,41 @@
           "polls": [
             {
               "poll": "AP",
-              "rank": 9,
-              "as_of": "2026-11-29",
-              "week": "2026 NCAA Football Rankings - AP Poll Week 14"
+              "rank": 10,
+              "as_of": "2026-12-06",
+              "week": "2026 NCAA Football Rankings - AP Poll Week 15"
             },
             {
               "poll": "Coaches",
               "rank": 10,
-              "as_of": "2026-11-29",
-              "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 14"
+              "as_of": "2026-12-06",
+              "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 15"
             },
             {
               "poll": "CFP",
               "rank": 8,
-              "as_of": "2026-12-01",
-              "week": "2026 NCAA Football Rankings - CFP Rankings Week 14"
+              "as_of": "2026-12-06",
+              "week": "2026 NCAA Football Rankings - CFP Rankings Week 15"
             }
           ],
           "polls_checked": [
             {
               "poll": "CFP",
-              "as_of": "2026-12-01",
-              "week": "2026 NCAA Football Rankings - CFP Rankings Week 14"
+              "as_of": "2026-12-06",
+              "week": "2026 NCAA Football Rankings - CFP Rankings Week 15"
             },
             {
               "poll": "AP",
-              "as_of": "2026-11-29",
-              "week": "2026 NCAA Football Rankings - AP Poll Week 14"
+              "as_of": "2026-12-06",
+              "week": "2026 NCAA Football Rankings - AP Poll Week 15"
             },
             {
               "poll": "Coaches",
-              "as_of": "2026-11-29",
-              "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 14"
+              "as_of": "2026-12-06",
+              "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 15"
             }
           ],
-          "checked": "2026-12-05T21:00:45-07:00"
+          "checked": "2026-12-06T20:24:45-07:00"
         },
         "mbb": {
           "record": "8-1",
@@ -2465,7 +2472,7 @@
               "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 5"
             }
           ],
-          "checked": "2026-12-05T21:00:45-07:00"
+          "checked": "2026-12-06T20:24:45-07:00"
         }
       },
       "fight_song": {

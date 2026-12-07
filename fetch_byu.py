@@ -215,13 +215,15 @@ def fetch_polls(sport: str) -> list[dict]:
     path = SPORTS[sport]["path"]
     data = get(RANK_API.format(path=path))
     out = []
+    have: set[str] = set()
     for r in data.get("rankings") or []:
         label = _poll_label(r.get("shortName") or r.get("name") or "")
-        if not label:
+        # ESPN may publish both "CFP Rankings" and "CFP Seedings" (Selection Sunday); keep one CFP entry.
+        if not label or label in have:
             continue
         out.append({"poll": label, "as_of": (r.get("date") or "")[:10], "week": r.get("headline"),
                     "ranks": _ranks_from_site(r)})
-    have = {p["poll"] for p in out}
+        have.add(label)
     # When AP/Coaches have rolled to a new week, CFP stays on last Tuesday until the next release.
     season = (data.get("latestSeason") or data.get("requestedSeason") or {}).get("year")
     sport_name, _, league = path.partition("/")
@@ -355,7 +357,7 @@ def espn_says_final(g: dict) -> bool | None:
 
 
 def apply_results(dest: list[dict], src: list[dict], overwrite: bool = False, now: dt.datetime | None = None) -> int:
-    """Copy finals (and missing TV/start) from src onto matching dest games. Never invents a score.
+    """Copy finals (and missing TV/start/venue/note/postseason) from src onto matching dest games. Never invents a score.
     If src is ESPN and the game is not final, any existing result on dest is cleared."""
     now = now or dt.datetime.now(DEN)
     n = 0
@@ -389,6 +391,12 @@ def apply_results(dest: list[dict], src: list[dict], overwrite: bool = False, no
             g["tv"], g["tv_all"] = s["tv"], s.get("tv_all") or [s["tv"]]
         if g.get("start") is None and s.get("start"):
             g["start"] = s["start"]
+        if not g.get("venue") and s.get("venue"):
+            g["venue"] = s["venue"]
+        if not g.get("note") and s.get("note"):
+            g["note"] = s["note"]
+        if g.get("postseason") is None and s.get("postseason") is not None:
+            g["postseason"] = s["postseason"]
     return n
 
 
