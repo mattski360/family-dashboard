@@ -5,7 +5,7 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-09T20:07:16-07:00",
+    "last_updated": "2026-12-10T20:10:38-07:00",
     "school_feed_synced": "2026-12-06T20:23:30-07:00",
     "school_feed_window": [
       "2026-12-05",
@@ -2487,7 +2487,7 @@
     "luke": {
       "connected": true,
       "source": "canvas",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "courses": [
         {
           "name": "English 9 (Coleman)",
@@ -2497,7 +2497,7 @@
         {
           "name": "D.E.A.R.",
           "short": "D.E.A.R.",
-          "pct": 95.49
+          "pct": 96.65
         },
         {
           "name": "History of the United States (Chancellor)",
@@ -2507,12 +2507,12 @@
         {
           "name": "Biology (Anderson)",
           "short": "Biology",
-          "pct": 98.17
+          "pct": 97.48
         },
         {
           "name": "Geometry (Lam)",
           "short": "Geometry",
-          "pct": 93.38
+          "pct": 93.5
         },
         {
           "name": "Patriot Chorale (Washburn)",
@@ -2521,7 +2521,7 @@
         }
       ],
       "previous": {
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "courses": [
           {
             "name": "English 9 (Coleman)",
@@ -2536,12 +2536,12 @@
           {
             "name": "History of the United States (Chancellor)",
             "short": "US History",
-            "pct": 91.8
+            "pct": 91.97
           },
           {
             "name": "Biology (Anderson)",
             "short": "Biology",
-            "pct": 97.75
+            "pct": 98.17
           },
           {
             "name": "Geometry (Lam)",
@@ -2556,12 +2556,12 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-09T20:06:43-07:00"
+      "checked_at": "2026-12-10T20:10:21-07:00"
     },
     "wyatt": {
       "connected": true,
       "source": "canvas",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "courses": [
         {
           "name": "English 8 Term 2",
@@ -2581,7 +2581,7 @@
         {
           "name": "Science 8",
           "short": "Science 8",
-          "pct": 94.21
+          "pct": 93.01
         },
         {
           "name": "Utah History",
@@ -2590,7 +2590,7 @@
         }
       ],
       "previous": {
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "courses": [
           {
             "name": "English 8 Term 2",
@@ -2610,22 +2610,22 @@
           {
             "name": "Science 8",
             "short": "Science 8",
-            "pct": 93.99
+            "pct": 94.21
           },
           {
             "name": "Utah History",
             "short": "Utah History",
-            "pct": 89.01
+            "pct": 90.5
           }
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-09T20:06:43-07:00"
+      "checked_at": "2026-12-10T20:10:21-07:00"
     },
     "tanner": {
       "connected": true,
       "source": "veracross",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "courses": [
         {
           "name": "Art 5.3",
@@ -2650,7 +2650,7 @@
         {
           "name": "Math",
           "short": "Math",
-          "pct": 97.96
+          "pct": 98.34
         },
         {
           "name": "Spelling",
@@ -2664,7 +2664,7 @@
         }
       ],
       "previous": {
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "courses": [
           {
             "name": "Art 5.3",
@@ -2674,7 +2674,7 @@
           {
             "name": "Geography",
             "short": "Geography",
-            "pct": 93.68
+            "pct": 94.31
           },
           {
             "name": "History",
@@ -2689,7 +2689,7 @@
           {
             "name": "Math",
             "short": "Math",
-            "pct": 98.25
+            "pct": 97.96
           },
           {
             "name": "Spelling",
@@ -2704,7 +2704,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-09T20:06:43-07:00",
+      "checked_at": "2026-12-10T20:10:21-07:00",
       "check_failed_at": "2026-11-07T21:07:35-07:00"
     }
   },
