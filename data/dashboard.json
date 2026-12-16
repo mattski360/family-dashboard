@@ -5,7 +5,7 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-14T20:04:42-07:00",
+    "last_updated": "2026-12-15T20:10:49-07:00",
     "school_feed_synced": "2026-12-13T20:18:09-07:00",
     "school_feed_window": [
       "2026-12-12",
@@ -2565,12 +2565,12 @@
     "luke": {
       "connected": true,
       "source": "canvas",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "courses": [
         {
           "name": "English 9 (Coleman)",
           "short": "English 9",
-          "pct": 94.93
+          "pct": 95.42
         },
         {
           "name": "D.E.A.R.",
@@ -2580,7 +2580,7 @@
         {
           "name": "History of the United States (Chancellor)",
           "short": "US History",
-          "pct": 92.14
+          "pct": 91.85
         },
         {
           "name": "Biology (Anderson)",
@@ -2590,7 +2590,7 @@
         {
           "name": "Geometry (Lam)",
           "short": "Geometry",
-          "pct": 93.75
+          "pct": 90.73
         },
         {
           "name": "Patriot Chorale (Washburn)",
@@ -2599,12 +2599,12 @@
         }
       ],
       "previous": {
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "courses": [
           {
             "name": "English 9 (Coleman)",
             "short": "English 9",
-            "pct": 90.65
+            "pct": 94.93
           },
           {
             "name": "D.E.A.R.",
@@ -2614,7 +2614,7 @@
           {
             "name": "History of the United States (Chancellor)",
             "short": "US History",
-            "pct": 91.97
+            "pct": 92.14
           },
           {
             "name": "Biology (Anderson)",
@@ -2634,7 +2634,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-14T20:04:08-07:00"
+      "checked_at": "2026-12-15T20:10:32-07:00"
     },
     "wyatt": {
       "connected": true,
@@ -2699,12 +2699,12 @@
       },
       "check_status": "signin",
       "checked_at": "2026-12-13T20:08:40-07:00",
-      "check_failed_at": "2026-12-14T20:04:08-07:00"
+      "check_failed_at": "2026-12-15T20:10:32-07:00"
     },
     "tanner": {
       "connected": true,
       "source": "veracross",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "courses": [
         {
           "name": "Art 5.3",
@@ -2729,7 +2729,7 @@
         {
           "name": "Math",
           "short": "Math",
-          "pct": 98.38
+          "pct": 98.23
         },
         {
           "name": "Spelling",
@@ -2743,7 +2743,7 @@
         }
       ],
       "previous": {
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-14",
         "courses": [
           {
             "name": "Art 5.3",
@@ -2753,7 +2753,7 @@
           {
             "name": "Geography",
             "short": "Geography",
-            "pct": 94.31
+            "pct": 94.82
           },
           {
             "name": "History",
@@ -2768,12 +2768,12 @@
           {
             "name": "Math",
             "short": "Math",
-            "pct": 98.07
+            "pct": 98.38
           },
           {
             "name": "Spelling",
             "short": "Spelling",
-            "pct": 88.85
+            "pct": 91.0
           },
           {
             "name": "Exercise Science 5.3",
@@ -2783,7 +2783,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-14T20:04:08-07:00",
+      "checked_at": "2026-12-15T20:10:32-07:00",
       "check_failed_at": "2026-11-07T21:07:35-07:00"
     }
   },
