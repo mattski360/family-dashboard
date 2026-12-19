@@ -1,0 +1,280 @@
+{
+  "display_mode": "cfp_bracket",
+  "_comment": "Toggle for the BYU 'Y' popup on the wall dashboard. display_mode: \"cfp_bracket\" shows the CFP bracket; \"schedule\" shows the normal BYU football + basketball schedule. build.py reads this file on every build (with or without --skip-byu-refresh), so refreshes never overwrite it. Switch back after the National Championship (Mon Jan 25, 2027) by setting display_mode to \"schedule\" and rebuilding.",
+  "season": "2026–27",
+  "title": "College Football Playoff",
+  "source": "collegefootballplayoff.com schedule; NCAA.com and CBS Sports bracket pages",
+  "updated": "2026-12-19T14:25:00-07:00",
+  "seeds": [
+    {
+      "seed": 1,
+      "team": "Georgia",
+      "record": "12-1",
+      "bye": true
+    },
+    {
+      "seed": 2,
+      "team": "Utah",
+      "record": "13-0",
+      "bye": true
+    },
+    {
+      "seed": 3,
+      "team": "Notre Dame",
+      "record": "11-1",
+      "bye": true
+    },
+    {
+      "seed": 4,
+      "team": "Wake Forest",
+      "record": "12-1",
+      "bye": true
+    },
+    {
+      "seed": 5,
+      "team": "Texas",
+      "record": "10-3"
+    },
+    {
+      "seed": 6,
+      "team": "Tennessee",
+      "record": "10-2"
+    },
+    {
+      "seed": 7,
+      "team": "Miami",
+      "record": "11-2"
+    },
+    {
+      "seed": 8,
+      "team": "BYU",
+      "record": "11-2"
+    },
+    {
+      "seed": 9,
+      "team": "Indiana",
+      "record": "11-3"
+    },
+    {
+      "seed": 10,
+      "team": "Texas Tech",
+      "record": "11-2"
+    },
+    {
+      "seed": 11,
+      "team": "Iowa",
+      "record": "10-2"
+    },
+    {
+      "seed": 12,
+      "team": "Boise State",
+      "record": "11-2"
+    }
+  ],
+  "games": [
+    {
+      "id": "fr1",
+      "round": "first",
+      "label": "First Round",
+      "date": "2026-12-18",
+      "when": "Fri Dec 18",
+      "time": "6:00 PM MT",
+      "venue": "Provo, UT",
+      "a": {
+        "seed": 8,
+        "team": "BYU",
+        "score": 31
+      },
+      "b": {
+        "seed": 9,
+        "team": "Indiana",
+        "score": 21
+      },
+      "status": "final",
+      "winner": "a"
+    },
+    {
+      "id": "fr2",
+      "round": "first",
+      "label": "First Round",
+      "date": "2026-12-19",
+      "when": "Sat Dec 19",
+      "time": "1:30 PM MT",
+      "venue": "Austin, TX",
+      "a": {
+        "seed": 12,
+        "team": "Boise State"
+      },
+      "b": {
+        "seed": 5,
+        "team": "Texas"
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "fr3",
+      "round": "first",
+      "label": "First Round",
+      "date": "2026-12-19",
+      "when": "Sat Dec 19",
+      "time": "5:30 PM MT",
+      "venue": "Miami Gardens, FL",
+      "a": {
+        "seed": 10,
+        "team": "Texas Tech"
+      },
+      "b": {
+        "seed": 7,
+        "team": "Miami"
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "fr4",
+      "round": "first",
+      "label": "First Round",
+      "date": "2026-12-19",
+      "when": "Sat Dec 19",
+      "time": "10:00 AM MT",
+      "venue": "Knoxville, TN",
+      "a": {
+        "seed": 11,
+        "team": "Iowa",
+        "score": 25
+      },
+      "b": {
+        "seed": 6,
+        "team": "Tennessee",
+        "score": 24
+      },
+      "status": "final",
+      "winner": "a"
+    },
+    {
+      "id": "qf_peach",
+      "round": "quarter",
+      "label": "Peach Bowl",
+      "date": "2027-01-01",
+      "when": "Fri Jan 1",
+      "time": "2:00 PM MT",
+      "tv": "ABC/ESPN",
+      "venue": "Atlanta, GA",
+      "a": {
+        "seed": 1,
+        "team": "Georgia"
+      },
+      "b": {
+        "from": "fr1"
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "qf_rose",
+      "round": "quarter",
+      "label": "Rose Bowl",
+      "date": "2027-01-01",
+      "when": "Fri Jan 1",
+      "time": "6:00 PM MT",
+      "tv": "ESPN",
+      "venue": "Pasadena, CA",
+      "a": {
+        "seed": 4,
+        "team": "Wake Forest"
+      },
+      "b": {
+        "from": "fr2"
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "qf_fiesta",
+      "round": "quarter",
+      "label": "Fiesta Bowl",
+      "date": "2026-12-30",
+      "when": "Wed Dec 30",
+      "time": "5:30 PM MT",
+      "tv": "TNT",
+      "venue": "Glendale, AZ",
+      "a": {
+        "seed": 2,
+        "team": "Utah"
+      },
+      "b": {
+        "from": "fr3"
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "qf_cotton",
+      "round": "quarter",
+      "label": "Cotton Bowl",
+      "date": "2027-01-01",
+      "when": "Fri Jan 1",
+      "time": "10:00 AM MT",
+      "tv": "TNT",
+      "venue": "Arlington, TX",
+      "a": {
+        "seed": 3,
+        "team": "Notre Dame"
+      },
+      "b": {
+        "from": "fr4"
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "sf_orange",
+      "round": "semi",
+      "label": "Orange Bowl",
+      "date": "2027-01-14",
+      "when": "Thu Jan 14",
+      "time": "5:30 PM MT",
+      "venue": "Miami Gardens, FL",
+      "a": {
+        "from": "qf_peach"
+      },
+      "b": {
+        "from": "qf_rose"
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "sf_sugar",
+      "round": "semi",
+      "label": "Sugar Bowl",
+      "date": "2027-01-15",
+      "when": "Fri Jan 15",
+      "time": "5:30 PM MT",
+      "venue": "New Orleans, LA",
+      "a": {
+        "from": "qf_fiesta"
+      },
+      "b": {
+        "from": "qf_cotton"
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "ncg",
+      "round": "final",
+      "label": "National Championship",
+      "date": "2027-01-25",
+      "when": "Mon Jan 25",
+      "time": "5:30 PM MT",
+      "venue": "Las Vegas, NV",
+      "a": {
+        "from": "sf_orange"
+      },
+      "b": {
+        "from": "sf_sugar"
+      },
+      "status": "scheduled"
+    }
+  ],
+  "byu_path": [
+    "fr1",
+    "qf_peach",
+    "sf_orange",
+    "ncg"
+  ]
+}

@@ -908,10 +908,246 @@ def byu_live_polls(s: dict, gs: list[dict], today: dt.date) -> list[dict]:
     return out
 
 
+# ------------------------------------------------------------------ CFP bracket mode (BYU "Y" popup)
+# data/cfp_bracket.json -> "display_mode": "cfp_bracket" shows the College Football Playoff bracket in the BYU popup
+# instead of the BYU football/basketball schedule; "schedule" (or no file) shows the schedule exactly as before.
+# The file is separate from dashboard.json, so fetch_byu refreshes never touch it.
+CFP_ROUNDS = (("first", "First Round"), ("quarter", "Quarterfinals"), ("semi", "Semifinals"), ("final", "Championship"))
+
+
+def load_cfp_bracket() -> dict | None:
+    p = HERE / "data" / "cfp_bracket.json"
+    try:
+        c = json.loads(p.read_text())
+    except FileNotFoundError:
+        return None
+    except Exception as e:
+        print(f"[build] data/cfp_bracket.json unreadable ({e}); showing the BYU schedule", file=sys.stderr)
+        return None
+    return c if c.get("display_mode") == "cfp_bracket" else None
+
+
+CFP_LOGO_SVG = ('<svg class="cf-logo" viewBox="0 0 64 64" role="img" aria-label="College Football Playoff">'
+    '<defs><linearGradient id="cfpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2D27A"/><stop offset=".5" stop-color="#C9A24A"/><stop offset="1" stop-color="#9C7726"/></linearGradient></defs>'
+    '<path d="M32 2 58 11v19c0 15-10.6 26.6-26 32C16.6 56.6 6 45 6 30V11z" fill="url(#cfpg)" stroke="#0B1F3A" stroke-width="2.2" stroke-linejoin="round"/>'
+    '<path d="M32 6.5 53.8 14v16c0 12.6-8.8 22.6-21.8 27.6C18.9 52.6 10.2 42.6 10.2 30V14z" fill="#0B1F3A"/>'
+    '<g transform="rotate(-28 32 24)"><ellipse cx="32" cy="24" rx="15" ry="9" fill="#8B4A22" stroke="#F2D27A" stroke-width="1.4"/>'
+    '<path d="M22.5 24h19" stroke="#fff" stroke-width="1.3"/><path d="M28 21.6v4.8M31 21.6v4.8M34 21.6v4.8M37 21.6v4.8" stroke="#fff" stroke-width="1.2"/></g>'
+    '<text x="32" y="50" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="15" fill="#F2D27A" letter-spacing=".5">CFP</text>'
+    '</svg>')
+
+
+def render_cfp_bracket(c: dict, bb_html: str = "") -> str:
+    games = {g["id"]: g for g in c.get("games") or []}
+    byu_path = set(c.get("byu_path") or [])
+
+    def is_byu(t: dict) -> bool:
+        return (t or {}).get("team") == "BYU"
+
+    def side(g: dict, k: str) -> tuple[dict | None, str]:
+        """Resolved team for side k of game g, or (None, placeholder text) if not decided yet."""
+        t = g.get(k) or {}
+        if t.get("team"):
+            return t, ""
+        src = games.get(t.get("from") or "")
+        if src:
+            if src.get("status") == "final" and src.get("winner") in ("a", "b"):
+                w = src.get(src["winner"]) or {}
+                if w.get("team"):
+                    return w, ""
+            if src.get("round") == "first":
+                names = [f'{x.get("seed")} {x.get("team")}' for x in (src.get("a") or {}, src.get("b") or {}) if x.get("team")]
+                return None, " / ".join(names) if names else "TBD"
+            return None, f'{src.get("label", "TBD")} winner'
+        return None, "TBD"
+
+    def team_row(g: dict, k: str) -> str:
+        t, ph = side(g, k)
+        final = g.get("status") == "final"
+        if t is None:
+            return f'<div class="cf-t tbd"><span class="cf-s"></span><span class="cf-n">{esc(ph)}</span></div>'
+        won = final and g.get("winner") == k
+        lost = final and g.get("winner") in ("a", "b") and not won
+        cls = "cf-t" + (" byu" if is_byu(t) else "") + (" won" if won else "") + (" lost" if lost else "")
+        sc = t.get("score")
+        mark = '<span class="cf-w">&#10003;</span>' if won else ""
+        return (f'<div class="{cls}"><span class="cf-s">{esc(t.get("seed", ""))}</span>'
+                f'<span class="cf-n">{esc(t.get("team", ""))}</span>{mark}'
+                f'<span class="cf-p">{esc(sc) if sc is not None and g.get("status") in ("final", "live") else ""}</span></div>')
+
+    def card(g: dict) -> str:
+        st = g.get("status")
+        meta = f'{g.get("when", "")}' + (f' &middot; {esc(g.get("time"))}' if g.get("time") and st != "final" else "")
+        tag = ""
+        if st == "final":
+            tag = '<span class="cf-tag fin">Final</span>'
+        elif st == "live":
+            tag = '<span class="cf-tag live">Live</span>'
+        byu_in = any(is_byu(side(g, k)[0] or {}) for k in "ab")
+        cls = "cf-g" + (" path" if g["id"] in byu_path else "") + (" byug" if byu_in else "")
+        if byu_in and st == "final" and is_byu(side(g, g.get("winner") or "")[0] or {}):
+            cls += " byuwin"
+        return (f'<div class="{cls}" data-g="{esc(g["id"])}"><div class="cf-m"><span class="cf-b">{esc(g.get("venue") if g.get("round") == "first" and g.get("venue") else g.get("label", ""))}</span>{tag}'
+                f'<span class="cf-d">{meta}</span></div>{team_row(g, "a")}{team_row(g, "b")}</div>')
+
+    cols = []
+    for rk, rname in CFP_ROUNDS:
+        gs = [g for g in c.get("games") or [] if g.get("round") == rk]
+        cols.append(f'<div class="cf-col cf-{rk}"><div class="cf-rh">{esc(rname)}</div>'
+                    f'<div class="cf-gs">{"".join(card(g) for g in gs)}</div></div>')
+
+    # BYU banner: latest BYU result + BYU's next game
+    banner = ""
+    byu_games = [games[i] for i in c.get("byu_path") or [] if i in games]
+    last = next_ = None
+    alive = True
+    for g in byu_games:
+        if g.get("status") == "final":
+            last = g
+            w = side(g, g.get("winner") or "")[0] or {}
+            alive = is_byu(w)
+        elif next_ is None:
+            next_ = g
+    parts = []
+    if last:
+        wk = last.get("winner")
+        w, l = (side(last, wk)[0] or {}, side(last, "b" if wk == "a" else "a")[0] or {})
+        if is_byu(w):
+            parts.append(f'<div class="cf-ban win"><span class="cf-chk">&#10003;</span><div><small>{esc(last.get("label", ""))} &middot; {esc(last.get("when", ""))}</small>'
+                         f'<b>BYU wins! <span class="cf-sc">{esc(w.get("score", ""))}&ndash;{esc(l.get("score", ""))}</span></b>'
+                         f'<span class="cf-opp">No. {esc(w.get("seed", ""))} BYU def. No. {esc(l.get("seed", ""))} {esc(l.get("team", ""))}</span></div></div>')
+        else:
+            parts.append(f'<div class="cf-ban"><div><small>{esc(last.get("label", ""))} &middot; {esc(last.get("when", ""))}</small>'
+                         f'<b>{esc(w.get("team", ""))} {esc(w.get("score", ""))}, BYU {esc(l.get("score", ""))}</b></div></div>')
+    if next_ and alive:
+        opp = [side(next_, k) for k in "ab"]
+        o = next((t for t, _ in opp if t and not is_byu(t)), None)
+        oph = next((ph for t, ph in opp if not t), "")
+        o_s = f'vs No. {esc(o.get("seed"))} {esc(o.get("team"))}' if o else f'vs {esc(oph or "TBD")}'
+        parts.append(f'<div class="cf-ban next"><div><small>Next for BYU &middot; {esc(next_.get("label", ""))}</small>'
+                     f'<b>{o_s}</b><span class="cf-opp">{esc(next_.get("when", ""))} &middot; {esc(next_.get("time", ""))}'
+                     f'{" &middot; " + esc(next_["tv"]) if next_.get("tv") else ""}{" &middot; " + esc(next_["venue"]) if next_.get("venue") else ""}</span></div></div>')
+    if not alive:
+        parts.append('<div class="cf-ban next"><div><small>Season complete</small><b>Go Cougs!</b></div></div>')
+    seeds = "".join(f'<span class="cf-seed{" byu" if s.get("team") == "BYU" else ""}"><i>{esc(s.get("seed"))}</i>{esc(s.get("team"))}</span>'
+                    for s in c.get("seeds") or [])
+    banner = (f'<div class="cf-top"><div class="cf-title">{CFP_LOGO_SVG}<div class="cf-tt"><b>{esc(c.get("title", "College Football Playoff"))}</b>'
+              f'<span>{esc(c.get("season", ""))} bracket</span></div></div>{"".join(parts)}</div>')
+    feeds = {g["id"]: [g[k]["from"] for k in "ab" if (g.get(k) or {}).get("from")] for g in c.get("games") or []}
+    feeds_attr = esc(json.dumps(feeds, separators=(",", ":")))
+    main = (f'<div class="cf-main">{banner}<div class="cf-br" data-feeds="{feeds_attr}"><svg class="cf-links" aria-hidden="true"></svg>{"".join(cols)}</div>'
+            f'<div class="cf-seeds"><small>Seeds</small>{seeds}</div></div>')
+    if bb_html:
+        return f'<div class="bp-body cfp with-bb">{main}<aside class="cf-side">{bb_html}</aside></div>'
+    return f'<div class="bp-body cfp">{main}</div>'
+
+
+CFP_CSS = """
+#byupop .bp-body.cfp{display:flex;flex-direction:column;gap:1.3vmin;padding:1.5vmin 2vmin 1.2vmin;font-size:clamp(13px,1.75vmin,22px)}
+#byupop .cf-top{display:flex;align-items:stretch;gap:1.2vmin}
+#byupop .cf-title{display:flex;flex-direction:row;align-items:center;gap:.55em;padding-right:.6vmin;min-width:0}
+#byupop .cf-tt{display:flex;flex-direction:column;justify-content:center;min-width:0}
+#byupop .cf-logo{flex:none;width:2.7em;height:2.7em;display:block}
+#byupop .cf-title b{font-size:1.35em;font-weight:900;color:#002E5D;line-height:1.1}
+#byupop .cf-tt span{color:#5A6B85;font-weight:700;font-size:.85em}
+#byupop .cf-ban{flex:1 1 0;display:flex;align-items:center;gap:.8em;border-radius:1.2vmin;padding:.55em .9em;background:#F1F5FA;border:.2vmin solid #D6E0EC;min-width:0}
+#byupop .cf-ban>div{display:flex;flex-direction:column;min-width:0}
+#byupop .cf-ban small{font-size:.68em;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+#byupop .cf-ban b{font-size:1.25em;font-weight:900;line-height:1.15}
+#byupop .cf-ban .cf-opp{font-size:.82em;font-weight:700;opacity:.92}
+#byupop .cf-ban.win{background:#002E5D;color:#fff;border-color:#002E5D}
+#byupop .cf-ban.next{background:#EAF2FC;border-color:#0062B8;color:#002E5D}
+#byupop .cf-chk{flex:none;width:1.9em;height:1.9em;border-radius:50%;background:#fff;color:#002E5D;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15em}
+#byupop .cf-br{position:relative;display:grid;grid-template-columns:1.08fr 1.18fr 1.02fr .98fr;gap:4.2vmin}
+#byupop .cf-col{position:relative;z-index:1;display:flex;flex-direction:column;min-width:0}
+#byupop .cf-rh{font-size:.72em;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#0062B8;text-align:center;padding-bottom:.35em;border-bottom:.3vmin solid #0062B8;margin-bottom:.6vmin}
+#byupop .cf-gs{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:.7vmin}
+#byupop .cf-g{position:relative;background:#fff;border:.2vmin solid #D6E0EC;border-radius:1vmin;overflow:visible;box-shadow:0 .2vmin .6vmin rgba(0,46,93,.06)}
+#byupop .cf-g.path{border-color:#0062B8;border-width:.3vmin;background:#F5F9FE}
+#byupop .cf-g.byuwin{border-color:#002E5D;background:#EAF2FC}
+#byupop .cf-m{display:flex;align-items:baseline;gap:.45em;padding:.25em .6em;background:#F1F5FA;font-size:.7em;color:#3A4A63;border-radius:.8vmin .8vmin 0 0}
+#byupop .cf-g.path .cf-m{background:#DCE9F8}
+#byupop .cf-b{font-weight:900;color:#002E5D;white-space:nowrap}
+#byupop .cf-d{margin-left:auto;white-space:nowrap;font-weight:700}
+#byupop .cf-tag{font-weight:900;font-size:.9em;border-radius:.4em;padding:0 .4em;background:#D6E0EC;color:#002E5D}
+#byupop .cf-tag.live{background:#9A2B2B;color:#fff}
+#byupop .cf-t{display:flex;align-items:center;gap:.5em;padding:.22em .6em;font-weight:700;border-top:1px solid #E8EEF5}
+#byupop .cf-s{flex:none;width:1.5em;text-align:center;font-size:.78em;font-weight:900;color:#5A6B85;background:#EEF2F7;border-radius:.35em}
+#byupop .cf-n{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#byupop .cf-p{font-weight:900;min-width:1.3em;text-align:right}
+#byupop .cf-w{color:#0B7A3B;font-weight:900}
+#byupop .cf-t.won{font-weight:900;color:#0B1F3A}
+#byupop .cf-t.lost{color:#7A879B;font-weight:600}
+#byupop .cf-t.byu{background:#002E5D;color:#fff;font-weight:900}
+#byupop .cf-t.byu .cf-s{background:#fff;color:#002E5D}
+#byupop .cf-t.byu .cf-w{color:#FFD34D}
+#byupop .cf-t.tbd .cf-n{color:#7A879B;font-weight:600;font-style:italic;font-size:.86em}
+#byupop .cf-seeds{display:flex;flex-wrap:wrap;align-items:center;gap:.4em;font-size:.72em}
+#byupop .cf-seeds small{font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#5A6B85;margin-right:.2em}
+#byupop .cf-seed{display:inline-flex;align-items:center;gap:.3em;background:#F1F5FA;border-radius:1em;padding:.08em .6em .08em .15em;font-weight:700;color:#3A4A63}
+#byupop .cf-seed i{font-style:normal;font-weight:900;background:#D6E0EC;color:#002E5D;border-radius:1em;min-width:1.6em;text-align:center}
+#byupop .cf-seed.byu{background:#002E5D;color:#fff}
+#byupop .cf-seed.byu i{background:#fff;color:#002E5D}
+#byupop .cf-links{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;overflow:visible}
+#byupop .cf-links .lk{fill:none;stroke:#8FA4C0;stroke-width:3;stroke-linejoin:round}
+#byupop .cf-links .lk.byu{stroke:#0062B8;stroke-width:4}
+#byupop.cfp-on .bp-card{width:min(96vw,1680px);font-size:clamp(16px,1.55vmin,30px)}
+#byupop .bp-body.cfp{font-size:1em}
+#byupop .cf-m{flex-wrap:wrap;row-gap:0}
+#byupop .cf-final .cf-g{border-width:.3vmin}
+
+/* CFP mode keeps the BYU Men's Basketball column beside the bracket */
+#byupop .bp-body.cfp.with-bb{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,23.5%);gap:1.6vmin;align-items:stretch}
+#byupop .cf-main{display:flex;flex-direction:column;gap:1.3vmin;min-width:0}
+#byupop .cf-side{min-width:0;border-left:.25vmin solid #D6E0EC;padding-left:1.6vmin;font-size:.86em}
+#byupop .cf-side .bp-list li{padding:.28em 0}
+#byupop .with-bb .cf-br{gap:2.6vmin}
+#byupop .with-bb .cf-title b{font-size:1.2em}
+#byupop .with-bb .cf-m{gap:.3em .45em}
+#byupop .with-bb .cf-final .cf-m .cf-b{flex-basis:100%}
+#byupop .cf-t.tbd .cf-n{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.12}
+@media (orientation:portrait){#byupop .bp-body.cfp.with-bb{grid-template-columns:1fr}#byupop .cf-side{border-left:0;border-top:.25vmin solid #D6E0EC;padding-left:0;padding-top:1vmin}}
+@media (orientation:portrait){#byupop .cf-links{display:none}#byupop .cf-br{grid-template-columns:1fr 1fr}#byupop .cf-g::after{display:none}#byupop .cf-top{flex-wrap:wrap}}
+"""
+
+
+CFP_LINKS_JS = '''<script>(function(){
+  var br=document.querySelector('#byupop .cf-br'); if(!br) return;
+  var svg=br.querySelector('.cf-links'), feeds={}; try{feeds=JSON.parse(br.getAttribute('data-feeds')||'{}');}catch(e){}
+  var NS='http://www.w3.org/2000/svg';
+  function draw(){
+    if(!br.offsetWidth) return;
+    while(svg.firstChild) svg.removeChild(svg.firstChild);
+    if(getComputedStyle(svg).display==='none') return;
+    var R=br.getBoundingClientRect(), els={};
+    svg.setAttribute('viewBox','0 0 '+R.width+' '+R.height); svg.setAttribute('width',R.width); svg.setAttribute('height',R.height);
+    br.querySelectorAll('.cf-g[data-g]').forEach(function(e){els[e.getAttribute('data-g')]=e;});
+    Object.keys(feeds).forEach(function(to){
+      var t=els[to]; if(!t) return;
+      var tb=t.getBoundingClientRect(), tx=tb.left-R.left, ty=tb.top-R.top+tb.height/2;
+      feeds[to].forEach(function(f){
+        var s=els[f]; if(!s) return;
+        var sb=s.getBoundingClientRect(), sx=sb.right-R.left, sy=sb.top-R.top+sb.height/2, mx=(sx+tx)/2;
+        var path=document.createElementNS(NS,'path');
+        path.setAttribute('d','M'+sx+' '+sy+'H'+mx+'V'+ty+'H'+tx);
+        var byu=s.classList.contains('path')&&t.classList.contains('path');
+        path.setAttribute('class', byu?'lk byu':'lk');
+        svg.appendChild(path);
+      });
+    });
+  }
+  window.cfpDrawLinks=draw;
+  var pop=document.getElementById('byupop');
+  if(pop && window.MutationObserver){ new MutationObserver(draw).observe(pop,{attributes:true,attributeFilter:['class']}); }
+  window.addEventListener('resize',draw); setTimeout(draw,50); setTimeout(draw,600);
+})();</script>'''
+
+
 def render_byu_pop(data: dict, now: dt.datetime) -> str:
     byu = (data.get("sports") or {}).get("byu") or {}
     games = byu.get("games") or []
-    if not games:
+    cfp = load_cfp_bracket()
+    if not games and not cfp:
         return ""
     today = now.astimezone(ZoneInfo("America/Denver")).date()
     summ = byu.get("summary") or {}
@@ -977,7 +1213,7 @@ def render_byu_pop(data: dict, now: dt.datetime) -> str:
                     + (f'<h4>Recent</h4><ul class="bp-list">{rows_p}</ul>' if rows_p else "")
                     + (f'<h4>Up next</h4><ul class="bp-list nx">{rows_n}</ul>' if rows_n else "")
                     + '</section>')
-    upd = byu.get("updated")
+    upd = (cfp.get("updated") if cfp else None) or byu.get("updated")
     upd_s = ""
     if upd:
         u = dt.datetime.fromisoformat(upd).astimezone(ZoneInfo("America/Denver"))
@@ -1020,13 +1256,14 @@ def render_byu_pop(data: dict, now: dt.datetime) -> str:
 @media (max-height:620px) and (orientation:landscape){{#byupop .bp-card{{font-size:15px}}#byupop .nx li:nth-child(4){{display:none}}#byupop .bp-list li{{padding:.2em 0}}#byupop .bp-hd{{padding-top:1vmin;padding-bottom:1vmin}}}}
 body.byupop-on #cougs{{z-index:40}}
 </style>
-<div id="byupop" aria-hidden="true" data-song="{esc(src)}" data-song-cf="{esc(cf_src)}"><div class="bp-card" role="dialog" aria-label="BYU Cougars">
+<style>{CFP_CSS}</style>
+<div id="byupop"{' class="cfp-on"' if cfp else ''} aria-hidden="true" data-song="{esc(src)}" data-song-cf="{esc(cf_src)}"><div class="bp-card" role="dialog" aria-label="BYU Cougars">
 <button class="bp-x" id="bpx" type="button" aria-label="Close">&times;</button>
 <div class="bp-hd"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M2 4h12v4.2h-2.6L16 15.6l4.6-7.4H18V4h12v4.2h-2.2L19.6 20v4h3v4H9.4v-4h3v-4L4.2 8.2H2z"/></svg><b>BYU Cougars</b><span>Go Cougs!</span></div>
-<div class="bp-body">{"".join(cols)}</div>
+{render_cfp_bracket(cfp, cols[1] if len(cols) > 1 else "") if cfp else '<div class="bp-body">' + "".join(cols) + '</div>'}
 <div class="bp-ft"><span>{esc(upd_s)}</span><span>{esc(song.get("credit") or "")}</span></div>
 </div></div>
-<script>(function(){{
+{CFP_LINKS_JS if cfp else ''}<script>(function(){{
   var pop=document.getElementById('byupop'),y=document.getElementById('yegg');if(!pop||!y)return;
   var t=0,au=null,src=pop.getAttribute('data-song');
   function close(){{pop.classList.remove('on');document.body.classList.remove('byupop-on');pop.setAttribute('aria-hidden','true');clearTimeout(t);
