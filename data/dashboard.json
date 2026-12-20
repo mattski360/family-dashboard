@@ -5,7 +5,7 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-20T11:00:29-07:00",
+    "last_updated": "2026-12-20T11:24:03-07:00",
     "school_feed_synced": "2026-12-19T21:09:48-07:00",
     "school_feed_window": [
       "2026-12-18",
@@ -875,47 +875,6 @@
       "source": "ahs_feed"
     },
     {
-      "id": "fam-trip-20261225-florida",
-      "date": "2026-12-25",
-      "end_date": "2027-01-03",
-      "title": "Florida",
-      "note": "Family trip · Largo, then Kissimmee from Dec 30",
-      "who": [
-        "family"
-      ],
-      "priority": "normal",
-      "kind": "trip",
-      "source": "family"
-    },
-    {
-      "id": "fam-20261225-dl897",
-      "date": "2026-12-25",
-      "start": "07:45",
-      "end": "11:30",
-      "title": "Family flies Salt Lake → Atlanta",
-      "note": "Delta DL 897 · arrives 1:30 PM ET",
-      "who": [
-        "family"
-      ],
-      "priority": "normal",
-      "kind": "flight",
-      "source": "family"
-    },
-    {
-      "id": "fam-20261225-dl1167",
-      "date": "2026-12-25",
-      "start": "12:45",
-      "end": "14:15",
-      "title": "Family flies Atlanta → Tampa",
-      "note": "Delta DL 1167 · arrives 4:15 PM ET",
-      "who": [
-        "family"
-      ],
-      "priority": "normal",
-      "kind": "flight",
-      "source": "family"
-    },
-    {
       "id": "ahs-20261228-christmas-holiday-break",
       "date": "2026-12-28",
       "start": null,
@@ -994,20 +953,6 @@
       "priority": "high",
       "kind": "school",
       "source": "ahs_feed"
-    },
-    {
-      "id": "fam-20270103-dl1691",
-      "date": "2027-01-03",
-      "start": "17:15",
-      "end": "22:15",
-      "title": "Family flies Orlando → Salt Lake",
-      "note": "Delta DL 1691 · lands 10:15 PM MT",
-      "who": [
-        "family"
-      ],
-      "priority": "normal",
-      "kind": "flight",
-      "source": "family"
     },
     {
       "id": "ahs-20270104-christmas-holiday-break",
@@ -1193,18 +1138,6 @@
       ],
       "due": "2026-12-21",
       "hide_after": "2026-12-21",
-      "priority": "normal",
-      "done": false
-    },
-    {
-      "id": "todo-florida-dec25",
-      "text": "Family trip to Florida, Fri Dec 25 – Sun Jan 3",
-      "detail": "Leave SLC 7:45 AM Christmas Day (DL 897 to Atlanta, DL 1167 to Tampa); home Sun Jan 3 on DL 1691 from Orlando, lands 10:15 PM",
-      "who": [
-        "family"
-      ],
-      "due": "2026-12-25",
-      "hide_after": "2027-01-03",
       "priority": "normal",
       "done": false
     }

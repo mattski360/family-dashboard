@@ -430,7 +430,7 @@ add("social", "What is Utah's state motto?",
     ["Live Free or Die", "Industry", "Eureka", "Hope"], "Industry",
     "Utah's motto is Industry, which means hard work — just like the beehive symbol.")
 add("social", "The Wasatch Range is a:",
-    ["River in Texas", "Mountain range in Utah", "Desert in Nevada", "Lake in Florida"], "Mountain range in Utah",
+    ["River in Texas", "Mountain range in Utah", "Desert in Nevada", "Lake in Michigan"], "Mountain range in Utah",
     "The Wasatch Range runs along the western edge of the Rocky Mountains in Utah.")
 add("social", "What is the highest peak in Utah?",
     ["Mount Everest", "Kings Peak", "Pikes Peak", "Mount Whitney"], "Kings Peak",
