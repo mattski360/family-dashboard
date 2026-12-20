@@ -103,13 +103,16 @@
       "venue": "Austin, TX",
       "a": {
         "seed": 12,
-        "team": "Boise State"
+        "team": "Boise State",
+        "score": 18
       },
       "b": {
         "seed": 5,
-        "team": "Texas"
+        "team": "Texas",
+        "score": 44
       },
-      "status": "scheduled"
+      "status": "final",
+      "winner": "b"
     },
     {
       "id": "fr3",

@@ -5,14 +5,14 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-16T20:07:04-07:00",
-    "school_feed_synced": "2026-12-13T20:18:09-07:00",
+    "last_updated": "2026-12-19T21:09:59-07:00",
+    "school_feed_synced": "2026-12-19T21:09:48-07:00",
     "school_feed_window": [
-      "2026-12-12",
-      "2027-01-03"
+      "2026-12-18",
+      "2027-01-09"
     ],
     "later_days": 8,
-    "week_start": "2026-12-13",
+    "week_start": "2026-12-20",
     "motto": "We are Jensens, we are brave, we choose the right, and we always help others.",
     "prayer_rotation": {
       "anchor_sunday": "2026-10-04",
@@ -33,7 +33,8 @@
         "Manti Temple & Sanpete Heritage",
         "Sundance Nordic Center",
         "Ogden Union Station Museums",
-        "Brighton Night Skiing"
+        "Brighton Night Skiing",
+        "Special Olympics Utah Event Volunteer"
       ],
       "evening": [
         "Peaks Ice Arena Public Skate",
@@ -45,7 +46,8 @@
         "Draper Utah Temple Grounds",
         "Campfire Foil Dinners",
         "Momentum Lehi",
-        "Egg-Drop Engineering Challenge"
+        "Egg-Drop Engineering Challenge",
+        "Boondocks Fun Center"
       ]
     }
   },
@@ -693,98 +695,6 @@
       "source": "family"
     },
     {
-      "id": "ahs-20261215-on-a-7-period-schedule",
-      "date": "2026-12-15",
-      "start": "08:30",
-      "end": "15:10",
-      "title": "On a 7 period schedule",
-      "note": "",
-      "who": [
-        "luke"
-      ],
-      "flag": null,
-      "priority": "low",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
-      "id": "ahs-20261216-on-a-7-period-schedule",
-      "date": "2026-12-16",
-      "start": "08:30",
-      "end": "15:10",
-      "title": "On a 7 period schedule",
-      "note": "",
-      "who": [
-        "luke"
-      ],
-      "flag": null,
-      "priority": "low",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
-      "id": "ahs-20261217-k-5-spirit-apparel-day-santa-hats-permit",
-      "date": "2026-12-17",
-      "start": null,
-      "end": null,
-      "title": "K-5 Spirit Apparel Day & Santa hats permitted",
-      "note": "",
-      "who": [
-        "tanner"
-      ],
-      "flag": null,
-      "priority": "low",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
-      "id": "ahs-20261217-school-ends-at-12pm",
-      "date": "2026-12-17",
-      "start": null,
-      "end": null,
-      "title": "School ends at 12pm",
-      "note": "",
-      "who": [
-        "luke",
-        "tanner"
-      ],
-      "flag": "half_day",
-      "priority": "high",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
-      "id": "ahs-20261217-spirit-apparel-day",
-      "date": "2026-12-17",
-      "start": null,
-      "end": null,
-      "title": "Spirit apparel day",
-      "note": "",
-      "who": [
-        "luke"
-      ],
-      "flag": null,
-      "priority": "low",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
-      "id": "ahs-20261217-term-2-ends",
-      "date": "2026-12-17",
-      "start": null,
-      "end": null,
-      "title": "Term 2 ends",
-      "note": "",
-      "who": [
-        "luke",
-        "tanner"
-      ],
-      "flag": null,
-      "priority": "high",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
       "id": "fam-20261217-matt-flight",
       "date": "2026-12-17",
       "end_date": null,
@@ -798,51 +708,6 @@
       "priority": "normal",
       "kind": "flight",
       "source": "family"
-    },
-    {
-      "id": "ahs-20261217-christmas-sing-along",
-      "date": "2026-12-17",
-      "start": "08:40",
-      "end": "10:00",
-      "title": "Christmas Sing-Along",
-      "note": "",
-      "who": [
-        "tanner"
-      ],
-      "flag": null,
-      "priority": "normal",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
-      "id": "ahs-20261217-christmas-service-project",
-      "date": "2026-12-17",
-      "start": "10:00",
-      "end": "11:00",
-      "title": "Christmas Service Project",
-      "note": "",
-      "who": [
-        "luke"
-      ],
-      "flag": null,
-      "priority": "normal",
-      "kind": "school",
-      "source": "ahs_feed"
-    },
-    {
-      "id": "ahs-20261217-teddy-bear-service-project",
-      "date": "2026-12-17",
-      "start": "10:00",
-      "end": "10:30",
-      "title": "Teddy Bear Service Project",
-      "note": "",
-      "who": [
-        "tanner"
-      ],
-      "flag": null,
-      "priority": "normal",
-      "kind": "school",
-      "source": "ahs_feed"
     },
     {
       "id": "ahs-20261218-no-school-teacher-in-service",
@@ -890,6 +755,20 @@
       "priority": "high",
       "kind": "school",
       "source": "ahs_feed"
+    },
+    {
+      "id": "cga-20261221-winter-break",
+      "date": "2026-12-21",
+      "end_date": "2027-01-01",
+      "title": "Winter break",
+      "note": "",
+      "who": [
+        "wyatt"
+      ],
+      "flag": "no_school",
+      "priority": "high",
+      "kind": "school",
+      "source": "canyon_grove"
     },
     {
       "id": "ahs-20261222-christmas-holiday-break",
@@ -940,6 +819,18 @@
       "source": "ahs_feed"
     },
     {
+      "id": "fam-20261224-christmas-eve",
+      "date": "2026-12-24",
+      "title": "Christmas Eve",
+      "note": "",
+      "who": [
+        "family"
+      ],
+      "priority": "normal",
+      "kind": "event",
+      "source": "family"
+    },
+    {
       "id": "ahs-20261224-christmas-holiday-break",
       "date": "2026-12-24",
       "start": null,
@@ -956,6 +847,18 @@
       "source": "ahs_feed"
     },
     {
+      "id": "fam-20261225-christmas",
+      "date": "2026-12-25",
+      "title": "Christmas Day",
+      "note": "",
+      "who": [
+        "family"
+      ],
+      "priority": "normal",
+      "kind": "event",
+      "source": "family"
+    },
+    {
       "id": "ahs-20261225-christmas-holiday-break",
       "date": "2026-12-25",
       "start": null,
@@ -970,6 +873,47 @@
       "priority": "high",
       "kind": "school",
       "source": "ahs_feed"
+    },
+    {
+      "id": "fam-trip-20261225-florida",
+      "date": "2026-12-25",
+      "end_date": "2027-01-03",
+      "title": "Florida",
+      "note": "Family trip · Largo, then Kissimmee from Dec 30",
+      "who": [
+        "family"
+      ],
+      "priority": "normal",
+      "kind": "trip",
+      "source": "family"
+    },
+    {
+      "id": "fam-20261225-dl897",
+      "date": "2026-12-25",
+      "start": "07:45",
+      "end": "11:30",
+      "title": "Family flies Salt Lake → Atlanta",
+      "note": "Delta DL 897 · arrives 1:30 PM ET",
+      "who": [
+        "family"
+      ],
+      "priority": "normal",
+      "kind": "flight",
+      "source": "family"
+    },
+    {
+      "id": "fam-20261225-dl1167",
+      "date": "2026-12-25",
+      "start": "12:45",
+      "end": "14:15",
+      "title": "Family flies Atlanta → Tampa",
+      "note": "Delta DL 1167 · arrives 4:15 PM ET",
+      "who": [
+        "family"
+      ],
+      "priority": "normal",
+      "kind": "flight",
+      "source": "family"
     },
     {
       "id": "ahs-20261228-christmas-holiday-break",
@@ -1048,6 +992,67 @@
       ],
       "flag": "no_school",
       "priority": "high",
+      "kind": "school",
+      "source": "ahs_feed"
+    },
+    {
+      "id": "fam-20270103-dl1691",
+      "date": "2027-01-03",
+      "start": "17:15",
+      "end": "22:15",
+      "title": "Family flies Orlando → Salt Lake",
+      "note": "Delta DL 1691 · lands 10:15 PM MT",
+      "who": [
+        "family"
+      ],
+      "priority": "normal",
+      "kind": "flight",
+      "source": "family"
+    },
+    {
+      "id": "ahs-20270104-christmas-holiday-break",
+      "date": "2027-01-04",
+      "start": null,
+      "end": null,
+      "title": "Christmas Holiday Break",
+      "note": "",
+      "who": [
+        "luke",
+        "tanner"
+      ],
+      "flag": "no_school",
+      "priority": "high",
+      "kind": "school",
+      "source": "ahs_feed"
+    },
+    {
+      "id": "ahs-20270105-term-3-begins",
+      "date": "2027-01-05",
+      "start": null,
+      "end": null,
+      "title": "Term 3 begins",
+      "note": "",
+      "who": [
+        "luke",
+        "tanner"
+      ],
+      "flag": null,
+      "priority": "high",
+      "kind": "school",
+      "source": "ahs_feed"
+    },
+    {
+      "id": "ahs-20270107-5th-grade-bowditch-celebration",
+      "date": "2027-01-07",
+      "start": "13:15",
+      "end": "15:00",
+      "title": "5th Grade Bowditch Celebration",
+      "note": "",
+      "who": [
+        "tanner"
+      ],
+      "flag": null,
+      "priority": "normal",
       "kind": "school",
       "source": "ahs_feed"
     }
@@ -1176,166 +1181,196 @@
       "hide_after": "2026-12-18",
       "priority": "normal",
       "done": false
+    },
+    {
+      "id": "todo-winter-break-dec21",
+      "text": "Winter break begins Mon Dec 21",
+      "detail": "AHS Christmas Holiday Break and Canyon Grove winter break (through Jan 1); no youth activity Dec 24",
+      "who": [
+        "luke",
+        "wyatt",
+        "tanner"
+      ],
+      "due": "2026-12-21",
+      "hide_after": "2026-12-21",
+      "priority": "normal",
+      "done": false
+    },
+    {
+      "id": "todo-florida-dec25",
+      "text": "Family trip to Florida, Fri Dec 25 – Sun Jan 3",
+      "detail": "Leave SLC 7:45 AM Christmas Day (DL 897 to Atlanta, DL 1167 to Tampa); home Sun Jan 3 on DL 1691 from Orlando, lands 10:15 PM",
+      "who": [
+        "family"
+      ],
+      "due": "2026-12-25",
+      "hide_after": "2027-01-03",
+      "priority": "normal",
+      "done": false
     }
   ],
   "spiritual": {
     "come_follow_me": {
       "status": "ready",
-      "week_of": "2026-12-14",
-      "lesson": 51,
-      "dates_label": "Dec 14–20",
-      "title": "“I Have Loved You, Saith the Lord”",
-      "reading": "Malachi",
-      "summary": "Malachi reminded Israel that God never stopped loving them, invited them to return to Him, taught that the Lord blesses those who pay tithing, and promised that Elijah would turn hearts to families.",
+      "week_of": "2026-12-21",
+      "lesson": 52,
+      "dates_label": "Dec 21–27",
+      "title": "“We Have Waited for Him, and He Will Save Us”: Christmas",
+      "reading": "Christmas",
+      "summary": "Old Testament prophets looked forward with hope to the Messiah. That hope was fulfilled when Jesus Christ was born in Bethlehem, and He continues to come into our lives whenever we seek Him.",
       "questions": [
-        "How have I felt the Lord’s love for me? (Malachi 1:2)",
-        "In what ways do I need to “return” to the Lord? (Malachi 3:7)",
-        "Why does the Lord want us to pay tithing, and how has it strengthened our faith? (Malachi 3:8–12)",
-        "Why are you grateful that Elijah has come? (Malachi 4:5–6)"
+        "Why are these passages precious to you? (Isaiah 25:8–9)",
+        "How is Jesus like a lamb, star, shepherd, or light?",
+        "How does each title influence the way you think about Him? (Isaiah 9:6)",
+        "What traditions do you and your children have at Christmastime that help you focus on Jesus Christ?"
       ],
-      "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51?lang=eng",
+      "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/52?lang=eng",
       "previous": {
-        "show_before": "2026-12-14",
-        "lesson": 50,
-        "dates_label": "Dec 7–13",
-        "title": "“Holiness unto the Lord”",
-        "reading": "Haggai 1–2; Zechariah 1–4; 7–14",
-        "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50?lang=eng"
+        "show_before": "2026-12-21",
+        "lesson": 51,
+        "dates_label": "Dec 14–20",
+        "title": "“I Have Loved You, Saith the Lord”",
+        "reading": "Malachi",
+        "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51?lang=eng"
       },
       "featured_question": 0,
       "daily": [
         {
           "dow": "Mon",
-          "scripture": "Malachi 1:2",
-          "quote": "I have loved you, saith the Lord.",
-          "thought": "God loves you, even when life is hard. Name one way you felt His love today."
+          "scripture": "Isaiah 25:9",
+          "quote": "Lo, this is our God; we have waited for him, and he will save us",
+          "thought": "The prophets waited and hoped for the Savior. Talk about what your family is looking forward to this Christmas."
         },
         {
           "dow": "Tue",
-          "scripture": "Malachi 3:7",
-          "quote": "Return unto me, and I will return unto you, saith the Lord of hosts.",
-          "thought": "When we step toward Him, He steps toward us. What is one small step you can take tonight?"
+          "scripture": "Isaiah 9:6",
+          "quote": "For unto us a child is born, unto us a son is given",
+          "thought": "Jesus came as a baby in Bethlehem. Pick one of His names from this verse and share what it means to you."
         },
         {
           "dow": "Wed",
-          "scripture": "Malachi 1:11",
-          "quote": "in every place incense shall be offered unto my name, and a pure offering",
-          "thought": "Give the Lord your best. What is one thing you can do today with a pure heart?"
+          "scripture": "Luke 2:10",
+          "quote": "I bring you good tidings of great joy, which shall be to all people",
+          "thought": "The angel's news was for everyone, including you. Who could you share some Christmas joy with today?"
         },
         {
           "dow": "Thu",
-          "scripture": "Malachi 3:10",
-          "quote": "prove me now herewith, saith the Lord of hosts, if I will not open you the windows of heaven",
-          "thought": "Tithing is a way to put God first. Talk about a blessing you have noticed."
+          "scripture": "Isaiah 7:14",
+          "quote": "Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel",
+          "thought": "Immanuel means “God with us.” When have you felt that Heavenly Father and Jesus are with you?"
         },
         {
           "dow": "Fri",
-          "scripture": "Malachi 3:16",
-          "quote": "a book of remembrance was written before him for them that feared the Lord",
-          "thought": "Write down one way the Lord blessed you this week."
+          "scripture": "Isaiah 53:5",
+          "quote": "with his stripes we are healed",
+          "thought": "Jesus came to save us and heal us. Share one way the Savior has helped you this year."
         },
         {
           "dow": "Sat",
-          "scripture": "Malachi 4:2",
-          "quote": "unto you that fear my name shall the Sun of righteousness arise with healing in his wings",
-          "thought": "Jesus brings healing and hope. Who could you help feel His light?"
+          "scripture": "Luke 2:11",
+          "quote": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord",
+          "thought": "Merry Christmas! Read the Christmas story in Luke 2 together and share your favorite part."
         },
         {
           "dow": "Sun",
-          "scripture": "Malachi 4:6",
-          "quote": "he shall turn the heart of the fathers to the children, and the heart of the children to their fathers",
-          "thought": "Share a story about an ancestor or look at a family photo together."
+          "scripture": "Zephaniah 3:17",
+          "quote": "he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing",
+          "thought": "The Lord rejoices over you. Think of one gift you can give the Savior in the new year."
         }
       ],
       "daily_note": "Mon–Sun queue for the CFM week (week_of); the v3 dashboard shows the item whose dow matches the iPad's date. Replace on the Saturday refresh.",
       "deep_dive": {
         "_comment": "Tap-to-open study popup (live landscape). Filled on the Saturday refresh from the official lesson page for week_of. Quotes must be copied verbatim (KJV / manual). See README 'Study popups'.",
-        "week_of": "2026-12-14",
-        "intro": "“I have loved you,” the Lord told His people through the prophet Malachi. After generations of hardship, the Israelites wondered whether God really loved them. Malachi reminds us that God never stopped reaching out in patient, enduring love, and that Jesus Christ, “the Sun of Righteousness,” has come “with healing in his wings.”",
+        "week_of": "2026-12-21",
+        "intro": "The Old Testament carries a spirit of eager anticipation. In that way, it’s a little bit like the Christmas season. Beginning with Adam and Eve, Old Testament prophets and people looked forward with hope to the Messiah. That hope began to be realized when Jesus Christ was born in Bethlehem, and He came to deliver you, too.",
         "scripture_blocks": [
           {
-            "ref": "Malachi 1–2",
-            "about": "The Lord loves His people and asks for a pure offering"
+            "ref": "Isaiah 25:8–9",
+            "about": "“We have waited for him, and he will save us”"
           },
           {
-            "ref": "Malachi 3",
-            "about": "Return to the Lord, and pay tithing to receive the windows of heaven"
+            "ref": "Isaiah 9:6",
+            "about": "“For unto us a child is born” and the names of Jesus Christ"
           },
           {
-            "ref": "Malachi 4",
-            "about": "The Sun of Righteousness and the coming of Elijah"
+            "ref": "Luke 2:1–20",
+            "about": "The birth of Jesus Christ in Bethlehem"
+          },
+          {
+            "ref": "Matthew 2:1–12",
+            "about": "The wise men follow the star to find the Savior"
           }
         ],
         "principles": [
           {
-            "emoji": "💛",
-            "title": "“I have loved you, saith the Lord.”",
-            "ref": "Malachi 1:2",
-            "explain": "Even when Israel struggled, God kept loving them. He loves us the same way, and we can look back and notice the ways He has helped us."
+            "emoji": "🌟",
+            "title": "I rejoice in my Redeemer.",
+            "ref": "Isaiah 25:8–9",
+            "explain": "Long before Jesus was born, prophets felt joy as they spoke about the coming Messiah. We can rejoice too, because He came and He saves us."
           },
           {
-            "emoji": "🙌",
-            "title": "The Lord asks for “a pure offering.”",
-            "ref": "Malachi 1:6–14",
-            "explain": "The priests brought leftovers and damaged animals. Heavenly Father wants our best, given with real love, in what we give, say and do."
+            "emoji": "🐑",
+            "title": "Symbols can help me remember Jesus Christ.",
+            "ref": "Numbers 24:17; Psalm 23; Genesis 22:8",
+            "explain": "A star, a shepherd, a lamb, light, a rock: the Old Testament is full of symbols that point to Jesus. Christmas decorations like stars and lights can remind us of Him too."
           },
           {
-            "emoji": "🔄",
-            "title": "“Return unto me, and I will return unto you.”",
-            "ref": "Malachi 3:7",
-            "explain": "When we drift, we can always turn back. He promises to come toward us when we take a step toward Him."
+            "emoji": "📜",
+            "title": "“His name shall be called Wonderful.”",
+            "ref": "Isaiah 9:6",
+            "explain": "Jesus has many names and titles, like Wonderful, Counsellor, The Prince of Peace, and Immanuel. Each one teaches us something about who He is."
           },
           {
-            "emoji": "🪟",
-            "title": "The Lord opens the windows of heaven as I pay tithing.",
-            "ref": "Malachi 3:8–12",
-            "explain": "Paying tithing shows we trust God and put Him first. He promises blessings so big there is not “room enough to receive” them."
+            "emoji": "🎄",
+            "title": "Christmas traditions can point to Jesus Christ.",
+            "ref": "Exodus 12",
+            "explain": "Israelite families had feasts to turn their hearts to the Lord. Our Christmas traditions, like serving someone or giving the Savior a gift, can keep our focus on Him."
           },
           {
-            "emoji": "👨‍👩‍👧",
-            "title": "“I will send you Elijah the prophet.”",
-            "ref": "Malachi 4:5–6",
-            "explain": "Elijah came to the Kirtland Temple to give the sealing power, so families can be together forever. It turns our hearts to our ancestors and loved ones."
+            "emoji": "🎁",
+            "title": "Heavenly Father gave me the gift of His Son to be my Savior.",
+            "ref": "Isaiah 53:3–5",
+            "explain": "Heavenly Father's greatest gift is His Son. Jesus came to bear our griefs, carry our sorrows, and heal us."
           }
         ],
         "key_verses": [
           {
-            "ref": "Malachi 1:2",
-            "text": "I have loved you, saith the Lord. Yet ye say, Wherein hast thou loved us? Was not Esau Jacob’s brother? saith the Lord: yet I loved Jacob,"
+            "ref": "Isaiah 25:9",
+            "text": "And it shall be said in that day, Lo, this is our God; we have waited for him, and he will save us: this is the Lord; we have waited for him, we will be glad and rejoice in his salvation."
           },
           {
-            "ref": "Malachi 3:7",
-            "text": "Even from the days of your fathers ye are gone away from mine ordinances, and have not kept them. Return unto me, and I will return unto you, saith the Lord of hosts. But ye said, Wherein shall we return?"
+            "ref": "Isaiah 9:6",
+            "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace."
           },
           {
-            "ref": "Malachi 3:10",
-            "text": "Bring ye all the tithes into the storehouse, that there may be meat in mine house, and prove me now herewith, saith the Lord of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it."
+            "ref": "Luke 2:10–11",
+            "text": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
           },
           {
-            "ref": "Malachi 4:2",
-            "text": "But unto you that fear my name shall the Sun of righteousness arise with healing in his wings; and ye shall go forth, and grow up as calves of the stall."
+            "ref": "Isaiah 7:14",
+            "text": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel."
           },
           {
-            "ref": "Malachi 4:5–6",
-            "text": "Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord: And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with a curse."
+            "ref": "Isaiah 53:5",
+            "text": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed."
           }
         ],
         "quote": {
-          "text": "“I have loved you,” the Lord told His people through the prophet Malachi.",
-          "by": "Come, Follow Me—For Home and Church: Old Testament 2026, Dec. 14–20"
+          "text": "The Messiah came over 2,000 years ago, and He continues to come into our lives whenever we seek Him.",
+          "by": "Come, Follow Me—For Home and Church: Old Testament 2026, Dec. 21–27"
         },
         "questions": [
-          "How have I felt the Lord’s love for me? (Malachi 1:2)",
-          "Do my offerings to the Lord truly honor Him? (Malachi 1:6–11)",
-          "In what ways do I need to “return” to the Lord? (Malachi 3:7)",
-          "What would you tell a friend who asks why we pay tithing? (Malachi 3:8–12)",
-          "Why are you grateful that Elijah has come? (Malachi 4:5–6)"
+          "Why are these passages precious to you? What reasons do these scripture passages give to be joyful?",
+          "What other symbols, passages, and accounts have you found in the scriptures that testify of Jesus Christ?",
+          "How does each title influence the way you think about Him?",
+          "How is Jesus like a lamb, star, shepherd, or light?",
+          "What traditions do you and your children have at Christmastime that help you focus on Jesus Christ?"
         ],
         "activity": {
-          "title": "The Lord loves me",
-          "steps": "Ask: “Wherein hast [the Lord] loved us?” (Malachi 1:2). Pass a ball around; whoever holds it shares one reason they know Jesus loves them, and everyone draws a picture of it. Then read Malachi 3:10 together, standing by a window when you read “windows of heaven,” or pour water into a cup until it overflows to show “not room enough to receive it.”"
+          "title": "The Old Testament teaches me about Jesus",
+          "steps": "Use a Christmas decoration, like a star, lights, or a gift, to start a conversation about Jesus Christ. Then look in one or more of these scriptures for something that could symbolize Jesus Christ: Genesis 22:8; Numbers 24:17; Psalms 23:1; 27:1. Children could hold up a picture or decoration that goes with each verse as they read it. Ask: How is Jesus like a lamb, star, shepherd, or light? Consider singing a Christmas song together, like “Stars Were Gleaming” (Children’s Songbook, 37)."
         },
-        "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51?lang=eng"
+        "source_url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/52?lang=eng"
       }
     },
     "strength_of_youth": {
@@ -1462,7 +1497,7 @@
     "source": "H43 YW + YM Activities 2025 (Google Sheet, 2026 tab)",
     "source_url": "",
     "fallback_source_url": "https://www.highland43.org/wardannouncements",
-    "site_synced": "2026-12-13T20:18:10-07:00",
+    "site_synced": "2026-12-19T21:09:49-07:00",
     "note": "From the ward youth activities sheet; times/locations usually come by ward email/WhatsApp.",
     "youth_night": "Thu",
     "quorums": {
@@ -2087,9 +2122,10 @@
           ],
           "venue": "Marriott Center",
           "note": null,
+          "result": "W 106-57",
           "espn_id": "401921744",
-          "status": "STATUS_SCHEDULED",
-          "completed": false,
+          "status": "STATUS_FINAL",
+          "completed": true,
           "postseason": false
         },
         {
@@ -2105,12 +2141,11 @@
           ],
           "venue": "LaVell Edwards Stadium",
           "note": "College Football Playoff First Round Game",
+          "result": "W 31-21",
           "espn_id": "401874295",
-          "status": "STATUS_SCHEDULED",
-          "completed": false,
-          "postseason": true,
-          "opp_rank": 9,
-          "opp_rank_poll": "CFP"
+          "status": "STATUS_FINAL",
+          "completed": true,
+          "postseason": true
         },
         {
           "id": "byu-mbb-2026-12-19-san-diego-state",
@@ -2126,7 +2161,7 @@
           "venue": "Acrisure Arena",
           "note": "Acrisure Series",
           "espn_id": "401921677",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_HALFTIME",
           "completed": false,
           "postseason": false
         },
@@ -2147,6 +2182,27 @@
           "status": "STATUS_SCHEDULED",
           "completed": false,
           "postseason": false
+        },
+        {
+          "id": "byu-football-2027-01-01-georgia",
+          "sport": "football",
+          "date": "2027-01-01",
+          "start": "14:00",
+          "opponent": "Georgia",
+          "home_away": "neutral",
+          "tv": "ABC",
+          "tv_all": [
+            "ABC",
+            "ESPN"
+          ],
+          "venue": "Mercedes-Benz Stadium",
+          "note": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+          "espn_id": "401874342",
+          "status": "STATUS_SCHEDULED",
+          "completed": false,
+          "postseason": true,
+          "opp_rank": 1,
+          "opp_rank_poll": "CFP"
         },
         {
           "id": "byu-mbb-2027-01-02-arizona-state",
@@ -2201,7 +2257,7 @@
           "status": "STATUS_SCHEDULED",
           "completed": false,
           "postseason": false,
-          "opp_rank": 5,
+          "opp_rank": 12,
           "opp_rank_poll": "AP"
         },
         {
@@ -2221,7 +2277,7 @@
           "status": "STATUS_SCHEDULED",
           "completed": false,
           "postseason": false,
-          "opp_rank": 13,
+          "opp_rank": 11,
           "opp_rank_poll": "AP"
         },
         {
@@ -2274,7 +2330,9 @@
           "espn_id": "401922822",
           "status": "STATUS_SCHEDULED",
           "completed": false,
-          "postseason": false
+          "postseason": false,
+          "opp_rank": 22,
+          "opp_rank_poll": "AP"
         },
         {
           "id": "byu-mbb-2027-01-27-tcu",
@@ -2307,7 +2365,7 @@
           "status": "STATUS_SCHEDULED",
           "completed": false,
           "postseason": false,
-          "opp_rank": 1,
+          "opp_rank": 3,
           "opp_rank_poll": "AP"
         },
         {
@@ -2417,7 +2475,7 @@
           "status": "STATUS_SCHEDULED",
           "completed": false,
           "postseason": false,
-          "opp_rank": 13,
+          "opp_rank": 11,
           "opp_rank_poll": "AP"
         },
         {
@@ -2473,15 +2531,15 @@
           "status": "STATUS_SCHEDULED",
           "completed": false,
           "postseason": false,
-          "opp_rank": 8,
+          "opp_rank": 17,
           "opp_rank_poll": "AP"
         }
       ],
-      "updated": "2026-12-13T20:18:19-07:00",
+      "updated": "2026-12-19T21:09:59-07:00",
       "summary": {
         "football": {
           "record": "10-2",
-          "standing": "3rd in Big 12",
+          "standing": "2nd in Big 12",
           "polls": [
             {
               "poll": "AP",
@@ -2519,38 +2577,38 @@
               "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 15"
             }
           ],
-          "checked": "2026-12-13T20:18:18-07:00"
+          "checked": "2026-12-19T21:09:57-07:00"
         },
         "mbb": {
-          "record": "9-2",
+          "record": "10-2",
           "standing": "1st in Big 12",
           "polls": [
             {
               "poll": "AP",
-              "rank": 19,
-              "as_of": "2026-12-07",
-              "week": "2027 NCAA Basketball Rankings - AP Top 25 Week 6"
+              "rank": 24,
+              "as_of": "2026-12-14",
+              "week": "2027 NCAA Basketball Rankings - AP Top 25 Week 7"
             },
             {
               "poll": "Coaches",
-              "rank": 21,
-              "as_of": "2026-12-07",
-              "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 6"
+              "rank": 23,
+              "as_of": "2026-12-14",
+              "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 7"
             }
           ],
           "polls_checked": [
             {
               "poll": "AP",
-              "as_of": "2026-12-07",
-              "week": "2027 NCAA Basketball Rankings - AP Top 25 Week 6"
+              "as_of": "2026-12-14",
+              "week": "2027 NCAA Basketball Rankings - AP Top 25 Week 7"
             },
             {
               "poll": "Coaches",
-              "as_of": "2026-12-07",
-              "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 6"
+              "as_of": "2026-12-14",
+              "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 7"
             }
           ],
-          "checked": "2026-12-13T20:18:19-07:00"
+          "checked": "2026-12-19T21:09:59-07:00"
         }
       },
       "fight_song": {
@@ -2565,12 +2623,12 @@
     "luke": {
       "connected": true,
       "source": "canvas",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-19",
       "courses": [
         {
           "name": "English 9 (Coleman)",
           "short": "English 9",
-          "pct": 96.3
+          "pct": 94.64
         },
         {
           "name": "D.E.A.R.",
@@ -2580,12 +2638,12 @@
         {
           "name": "History of the United States (Chancellor)",
           "short": "US History",
-          "pct": 91.85
+          "pct": 94.16
         },
         {
           "name": "Biology (Anderson)",
           "short": "Biology",
-          "pct": 98.1
+          "pct": 97.8
         },
         {
           "name": "Geometry (Lam)",
@@ -2595,16 +2653,16 @@
         {
           "name": "Patriot Chorale (Washburn)",
           "short": "Patriot Chorale",
-          "pct": 98.31
+          "pct": 97.87
         }
       ],
       "previous": {
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "courses": [
           {
             "name": "English 9 (Coleman)",
             "short": "English 9",
-            "pct": 95.42
+            "pct": 96.3
           },
           {
             "name": "D.E.A.R.",
@@ -2619,66 +2677,66 @@
           {
             "name": "Biology (Anderson)",
             "short": "Biology",
-            "pct": 97.48
+            "pct": 98.1
           },
           {
             "name": "Geometry (Lam)",
             "short": "Geometry",
-            "pct": 90.73
+            "pct": 93.67
           },
           {
             "name": "Patriot Chorale (Washburn)",
             "short": "Patriot Chorale",
-            "pct": 98.1
+            "pct": 98.31
           }
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-16T20:06:41-07:00"
+      "checked_at": "2026-12-19T21:09:39-07:00"
     },
     "wyatt": {
       "connected": true,
       "source": "canvas",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-19",
       "courses": [
         {
           "name": "English 8 Term 2",
           "short": "English 8",
-          "pct": 97.51
+          "pct": 97.5
         },
         {
           "name": "Food & Nutrition",
           "short": "Food & Nutrition",
-          "pct": 97.8
+          "pct": 98.59
         },
         {
           "name": "Math 8",
           "short": "Math 8",
-          "pct": 93.73
+          "pct": 94.61
         },
         {
           "name": "Science 8",
           "short": "Science 8",
-          "pct": 92.91
+          "pct": 94.14
         },
         {
           "name": "Utah History",
           "short": "Utah History",
-          "pct": 90.85
+          "pct": 90.07
         }
       ],
       "previous": {
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-13",
         "courses": [
           {
             "name": "English 8 Term 2",
             "short": "English 8",
-            "pct": 97.18
+            "pct": 97.51
           },
           {
             "name": "Food & Nutrition",
             "short": "Food & Nutrition",
-            "pct": 97.2
+            "pct": 97.8
           },
           {
             "name": "Math 8",
@@ -2688,23 +2746,22 @@
           {
             "name": "Science 8",
             "short": "Science 8",
-            "pct": 93.01
+            "pct": 92.91
           },
           {
             "name": "Utah History",
             "short": "Utah History",
-            "pct": 90.5
+            "pct": 90.85
           }
         ]
       },
-      "check_status": "signin",
-      "checked_at": "2026-12-13T20:08:40-07:00",
-      "check_failed_at": "2026-12-16T20:06:41-07:00"
+      "check_status": "ok",
+      "checked_at": "2026-12-19T21:09:39-07:00"
     },
     "tanner": {
       "connected": true,
       "source": "veracross",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-19",
       "courses": [
         {
           "name": "Art 5.3",
@@ -2719,36 +2776,36 @@
         {
           "name": "History",
           "short": "History",
-          "pct": 102.86
+          "pct": 101.82
         },
         {
           "name": "Literature",
           "short": "Literature",
-          "pct": 100.0
+          "pct": 98.92
         },
         {
           "name": "Math",
           "short": "Math",
-          "pct": 98.37
+          "pct": 98.43
         },
         {
           "name": "Spelling",
           "short": "Spelling",
-          "pct": 91.0
+          "pct": 95.53
         },
         {
           "name": "Exercise Science 5.3",
           "short": "Exercise Science",
-          "pct": 95.0
+          "pct": 97.0
         },
         {
           "name": "Composition",
           "short": "Composition",
-          "pct": 96.0
+          "pct": 96.47
         }
       ],
       "previous": {
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "courses": [
           {
             "name": "Art 5.3",
@@ -2773,7 +2830,7 @@
           {
             "name": "Math",
             "short": "Math",
-            "pct": 98.23
+            "pct": 98.37
           },
           {
             "name": "Spelling",
@@ -2784,38 +2841,42 @@
             "name": "Exercise Science 5.3",
             "short": "Exercise Science",
             "pct": 95.0
+          },
+          {
+            "name": "Composition",
+            "short": "Composition",
+            "pct": 96.0
           }
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-16T20:06:41-07:00",
-      "check_failed_at": "2026-11-07T21:07:35-07:00"
+      "checked_at": "2026-12-19T21:09:39-07:00"
     }
   },
   "adventures": {
     "this_week": {
-      "week_start": "2026-12-13",
+      "week_start": "2026-12-20",
       "weekend": {
-        "#": "59",
-        "Name": "Brighton Night Skiing",
-        "Description": "Big-lift night riding after a day of rest",
-        "Location": "Brighton",
-        "Drive Time from Highland": "1 hr",
-        "Best Season(s)": "Dec-Apr",
-        "Cost Tier": "$$$",
-        "Category": "Winter",
-        "Reservation / Fee / Notes": "Night riding Wed-Mon 4-9 pm (2026-27)"
+        "#": "144",
+        "Name": "Special Olympics Utah Event Volunteer",
+        "Description": "Cheer, time and assist athletes at a games",
+        "Location": "Wasatch Front (varies)",
+        "Drive Time from Highland": "Varies",
+        "Best Season(s)": "Year-round",
+        "Cost Tier": "Free",
+        "Category": "Service",
+        "Reservation / Fee / Notes": "Register via Special Olympics Utah"
       },
       "evening": {
-        "#": "81",
-        "Name": "Egg-Drop Engineering Challenge",
-        "Description": "Design contraptions; drop from the deck",
-        "Location": "Home",
-        "Drive Time from Highland": "Home",
+        "#": "36",
+        "Name": "Boondocks Fun Center",
+        "Description": "Go-karts, mini golf, laser tag and arcade",
+        "Location": "Draper",
+        "Drive Time from Highland": "20 min",
         "Best Season(s)": "Year-round",
-        "Cost Tier": "$",
-        "Category": "Game Night & At-Home",
-        "Reservation / Fee / Notes": "Upgrade to model rockets next"
+        "Cost Tier": "$$",
+        "Category": "Indoor Fun",
+        "Reservation / Fee / Notes": "Weeknight specials"
       }
     }
   },
