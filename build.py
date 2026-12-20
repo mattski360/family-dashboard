@@ -1266,11 +1266,15 @@ body.byupop-on #cougs{{z-index:40}}
 {CFP_LINKS_JS if cfp else ''}<script>(function(){{
   var pop=document.getElementById('byupop'),y=document.getElementById('yegg');if(!pop||!y)return;
   var t=0,au=null,src=pop.getAttribute('data-song');
+  // Root-relative (/assets/...) so the MP3 resolves the same from /landscape, /landscape/ or /landscape/index.html.
+  function songUrl(s){{try{{return new URL(s,location.href).pathname;}}catch(e){{return s;}}}}
+  // Setting currentTime before the media has loaded throws InvalidStateError on some mobile browsers; skip it until then.
+  function rewind(a){{try{{if(a.readyState>0)a.currentTime=0;}}catch(e){{}}}}
   function close(){{pop.classList.remove('on');document.body.classList.remove('byupop-on');pop.setAttribute('aria-hidden','true');clearTimeout(t);
-    if(au){{try{{au.pause();au.currentTime=0;}}catch(e){{}}}}}}
+    if(au){{try{{au.pause();}}catch(e){{}}rewind(au);}}}}
   function arm(ms){{clearTimeout(t);t=setTimeout(close,ms);}}
   function open(){{pop.classList.add('on');document.body.classList.add('byupop-on');pop.setAttribute('aria-hidden','false');pop.querySelector('.bp-card').scrollTop=0;arm(30000);
-    if(src){{try{{au=au||new Audio(src);au.currentTime=0;
+    if(src){{try{{if(!au){{au=new Audio(songUrl(src));au.preload='auto';}}rewind(au);
       au.onloadedmetadata=function(){{if(!au.paused&&isFinite(au.duration)&&au.duration>3)arm(au.duration*1000+1500);}};
       au.onended=function(){{arm(1500);}};au.onerror=function(){{arm(30000);}};
       var p=au.play();if(p&&p.then)p.then(function(){{if(isFinite(au.duration)&&au.duration>3)arm((au.duration-au.currentTime)*1000+1500);}},function(){{arm(30000);}});
