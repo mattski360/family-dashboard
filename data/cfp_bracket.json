@@ -4,7 +4,7 @@
   "season": "2026–27",
   "title": "College Football Playoff",
   "source": "collegefootballplayoff.com schedule; NCAA.com and CBS Sports bracket pages",
-  "updated": "2026-12-19T14:25:00-07:00",
+  "updated": "2026-12-20T12:45:00-07:00",
   "seeds": [
     {
       "seed": 1,
@@ -124,13 +124,17 @@
       "venue": "Miami Gardens, FL",
       "a": {
         "seed": 10,
-        "team": "Texas Tech"
+        "team": "Texas Tech",
+        "score": 33
       },
       "b": {
         "seed": 7,
-        "team": "Miami"
+        "team": "Miami",
+        "score": 35
       },
-      "status": "scheduled"
+      "status": "final",
+      "winner": "b",
+      "note": "2OT"
     },
     {
       "id": "fr4",
