@@ -5,7 +5,7 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-20T12:45:42-07:00",
+    "last_updated": "2026-12-20T20:09:39-07:00",
     "school_feed_synced": "2026-12-19T21:09:48-07:00",
     "school_feed_window": [
       "2026-12-18",
@@ -2093,9 +2093,10 @@
           ],
           "venue": "Acrisure Arena",
           "note": "Acrisure Series",
+          "result": "L 69-70",
           "espn_id": "401921677",
-          "status": "STATUS_HALFTIME",
-          "completed": false,
+          "status": "STATUS_FINAL",
+          "completed": true,
           "postseason": false
         },
         {
@@ -2468,11 +2469,11 @@
           "opp_rank_poll": "AP"
         }
       ],
-      "updated": "2026-12-19T21:09:59-07:00",
+      "updated": "2026-12-20T20:09:39-07:00",
       "summary": {
         "football": {
           "record": "10-2",
-          "standing": "2nd in Big 12",
+          "standing": "3rd in Big 12",
           "polls": [
             {
               "poll": "AP",
@@ -2510,10 +2511,10 @@
               "week": "2026 NCAA Football Rankings - AFCA Coaches Poll Week 15"
             }
           ],
-          "checked": "2026-12-19T21:09:57-07:00"
+          "checked": "2026-12-20T20:09:37-07:00"
         },
         "mbb": {
-          "record": "10-2",
+          "record": "10-3",
           "standing": "1st in Big 12",
           "polls": [
             {
@@ -2541,7 +2542,7 @@
               "week": "2027 NCAA Basketball Rankings - Coaches Poll Week 7"
             }
           ],
-          "checked": "2026-12-19T21:09:59-07:00"
+          "checked": "2026-12-20T20:09:39-07:00"
         }
       },
       "fight_song": {
@@ -2556,7 +2557,7 @@
     "luke": {
       "connected": true,
       "source": "canvas",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "courses": [
         {
           "name": "English 9 (Coleman)",
@@ -2581,7 +2582,7 @@
         {
           "name": "Geometry (Lam)",
           "short": "Geometry",
-          "pct": 93.67
+          "pct": 191.7
         },
         {
           "name": "Patriot Chorale (Washburn)",
@@ -2590,12 +2591,12 @@
         }
       ],
       "previous": {
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-19",
         "courses": [
           {
             "name": "English 9 (Coleman)",
             "short": "English 9",
-            "pct": 96.3
+            "pct": 94.64
           },
           {
             "name": "D.E.A.R.",
@@ -2605,12 +2606,12 @@
           {
             "name": "History of the United States (Chancellor)",
             "short": "US History",
-            "pct": 91.85
+            "pct": 94.16
           },
           {
             "name": "Biology (Anderson)",
             "short": "Biology",
-            "pct": 98.1
+            "pct": 97.8
           },
           {
             "name": "Geometry (Lam)",
@@ -2620,17 +2621,17 @@
           {
             "name": "Patriot Chorale (Washburn)",
             "short": "Patriot Chorale",
-            "pct": 98.31
+            "pct": 97.87
           }
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-19T21:09:39-07:00"
+      "checked_at": "2026-12-20T20:09:29-07:00"
     },
     "wyatt": {
       "connected": true,
       "source": "canvas",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "courses": [
         {
           "name": "English 8 Term 2",
@@ -2651,50 +2652,45 @@
           "name": "Science 8",
           "short": "Science 8",
           "pct": 94.14
-        },
-        {
-          "name": "Utah History",
-          "short": "Utah History",
-          "pct": 90.07
         }
       ],
       "previous": {
-        "as_of": "2026-12-13",
+        "as_of": "2026-12-19",
         "courses": [
           {
             "name": "English 8 Term 2",
             "short": "English 8",
-            "pct": 97.51
+            "pct": 97.5
           },
           {
             "name": "Food & Nutrition",
             "short": "Food & Nutrition",
-            "pct": 97.8
+            "pct": 98.59
           },
           {
             "name": "Math 8",
             "short": "Math 8",
-            "pct": 93.73
+            "pct": 94.61
           },
           {
             "name": "Science 8",
             "short": "Science 8",
-            "pct": 92.91
+            "pct": 94.14
           },
           {
             "name": "Utah History",
             "short": "Utah History",
-            "pct": 90.85
+            "pct": 90.07
           }
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-19T21:09:39-07:00"
+      "checked_at": "2026-12-20T20:09:29-07:00"
     },
     "tanner": {
       "connected": true,
       "source": "veracross",
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "courses": [
         {
           "name": "Art 5.3",
@@ -2712,6 +2708,11 @@
           "pct": 101.82
         },
         {
+          "name": "Language",
+          "short": "Language",
+          "pct": 99.3
+        },
+        {
           "name": "Literature",
           "short": "Literature",
           "pct": 98.92
@@ -2720,6 +2721,11 @@
           "name": "Math",
           "short": "Math",
           "pct": 98.43
+        },
+        {
+          "name": "Music 5.3",
+          "short": "Music",
+          "pct": 95.0
         },
         {
           "name": "Spelling",
@@ -2738,7 +2744,7 @@
         }
       ],
       "previous": {
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-19",
         "courses": [
           {
             "name": "Art 5.3",
@@ -2753,37 +2759,37 @@
           {
             "name": "History",
             "short": "History",
-            "pct": 102.86
+            "pct": 101.82
           },
           {
             "name": "Literature",
             "short": "Literature",
-            "pct": 100.0
+            "pct": 98.92
           },
           {
             "name": "Math",
             "short": "Math",
-            "pct": 98.37
+            "pct": 98.43
           },
           {
             "name": "Spelling",
             "short": "Spelling",
-            "pct": 91.0
+            "pct": 95.53
           },
           {
             "name": "Exercise Science 5.3",
             "short": "Exercise Science",
-            "pct": 95.0
+            "pct": 97.0
           },
           {
             "name": "Composition",
             "short": "Composition",
-            "pct": 96.0
+            "pct": 96.47
           }
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-19T21:09:39-07:00"
+      "checked_at": "2026-12-20T20:09:29-07:00"
     }
   },
   "adventures": {
