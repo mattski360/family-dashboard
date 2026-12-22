@@ -5,7 +5,7 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-20T20:16:50-07:00",
+    "last_updated": "2026-12-21T20:12:30-07:00",
     "school_feed_synced": "2026-12-20T20:16:39-07:00",
     "school_feed_window": [
       "2026-12-19",
@@ -2610,12 +2610,12 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-20T20:09:29-07:00"
+      "checked_at": "2026-12-21T20:12:30-07:00"
     },
     "wyatt": {
       "connected": true,
       "source": "canvas",
-      "as_of": "2026-12-20",
+      "as_of": "2026-12-21",
       "courses": [
         {
           "name": "English 8 Term 2",
@@ -2636,10 +2636,15 @@
           "name": "Science 8",
           "short": "Science 8",
           "pct": 94.14
+        },
+        {
+          "name": "Utah History",
+          "short": "Utah History",
+          "pct": 90.54
         }
       ],
       "previous": {
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-20",
         "courses": [
           {
             "name": "English 8 Term 2",
@@ -2660,16 +2665,11 @@
             "name": "Science 8",
             "short": "Science 8",
             "pct": 94.14
-          },
-          {
-            "name": "Utah History",
-            "short": "Utah History",
-            "pct": 90.07
           }
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-20T20:09:29-07:00"
+      "checked_at": "2026-12-21T20:12:30-07:00"
     },
     "tanner": {
       "connected": true,
@@ -2773,7 +2773,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-20T20:09:29-07:00"
+      "checked_at": "2026-12-21T20:12:30-07:00"
     }
   },
   "adventures": {
