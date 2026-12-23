@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Publish the built pages to Cloudflare Pages (project family-dashboard, branch main).
-# Stages ONLY public output (index.html, v2/, v3/, landscape/, assets/, and the landscape-a/ + landscape-b/ redirects)
+# Stages ONLY public output (index.html, v2/, v3/, landscape/, assets/, secret-agent-hq/, and the landscape-a/ + landscape-b/ redirects)
 # -- never data/, scripts, private_hide.txt or previews -- and refuses to deploy (exit 3) if a hidden term appears in any staged file.
 # Needs /home/box/.secrets/cloudflare.env (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID) and wrangler + Node 22 in
 # /home/box/cf-tools (npm i node@22 wrangler). Exits 0 quietly-skipped (with a note) if the credentials are missing.
@@ -14,7 +14,7 @@ set -a; . "$ENV"; set +a
 export PATH="$TOOLS/node_modules/.bin:$PATH"
 STAGE=$(mktemp -d /tmp/fd-cf-XXXXXX); trap 'rm -rf "$STAGE"' EXIT
 cp index.html "$STAGE/"
-for d in v2 v3 landscape landscape-a landscape-b assets; do   # (old chores-*/cfm-* mockups no longer published)
+for d in v2 v3 landscape landscape-a landscape-b assets secret-agent-hq; do   # secret-agent-hq: static HQ page + gitignored theme.mp3   # (old chores-*/cfm-* mockups no longer published)
   [ -d "$d" ] && cp -r "$d" "$STAGE/"; done
 # fight song (gitignored, Cloudflare only): enable it in the staged pages
 if [ -f "$STAGE/assets/cougar-song.mp3" ]; then

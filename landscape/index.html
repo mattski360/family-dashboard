@@ -7538,5 +7538,28 @@ body.byupop-on #cougs{z-index:40}
   pop.addEventListener('click',function(e){e.stopPropagation();if(e.target===pop)close();});
   pop.addEventListener('pointerdown',function(e){e.stopPropagation();});
 })();</script>
+<style>
+/* hidden HQ gate: invisible 5-tap target, top-right corner (about 90x90 px). Sits above #stage but below every popup (18+). */
+#hqgate{position:fixed;top:0;right:0;width:90px;height:90px;z-index:15;background:transparent;opacity:0;border:0;margin:0;padding:0;
+  touch-action:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+</style>
+<div id="hqgate" aria-hidden="true"></div>
+<script>
+(function(){
+  // 5 taps (pointerup) on the invisible top-right target, all within 3 s of the first tap, open /secret-agent-hq/.
+  // Fewer taps do nothing. Events are stopped here, so taps in this corner never reach #stage or other handlers.
+  var g=document.getElementById('hqgate'); if(!g) return;
+  var taps=[], HQ_N=5, HQ_WIN=3000, going=0;
+  function stop(ev){ev.stopPropagation();}
+  ['pointerdown','pointercancel','click','touchstart','touchend','contextmenu'].forEach(function(t){g.addEventListener(t,function(ev){stop(ev);if(t==='contextmenu')ev.preventDefault();});});
+  g.addEventListener('pointerup',function(ev){
+    ev.stopPropagation(); if(going) return;
+    var now=Date.now();
+    taps=taps.filter(function(t){return now-t<=HQ_WIN;});
+    taps.push(now);
+    if(taps.length>=HQ_N){taps=[];going=1;location.href='/secret-agent-hq/';}
+  });
+})();
+</script>
 </body>
 </html>
