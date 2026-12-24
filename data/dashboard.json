@@ -5,7 +5,7 @@
     "tz_label": "MT",
     "theme": "light",
     "stale_after_days": 8,
-    "last_updated": "2026-12-22T20:09:13-07:00",
+    "last_updated": "2026-12-23T20:06:37-07:00",
     "school_feed_synced": "2026-12-20T20:16:39-07:00",
     "school_feed_window": [
       "2026-12-19",
@@ -2600,7 +2600,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-22T20:09:13-07:00"
+      "checked_at": "2026-12-23T20:06:37-07:00"
     },
     "wyatt": {
       "connected": true,
@@ -2659,7 +2659,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-22T20:09:13-07:00"
+      "checked_at": "2026-12-23T20:06:37-07:00"
     },
     "tanner": {
       "connected": true,
@@ -2763,7 +2763,7 @@
         ]
       },
       "check_status": "ok",
-      "checked_at": "2026-12-22T20:09:13-07:00"
+      "checked_at": "2026-12-23T20:06:37-07:00"
     }
   },
   "adventures": {
