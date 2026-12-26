@@ -902,7 +902,7 @@ function mon(){try{return new Intl.DateTimeFormat('en-US',{timeZone:'America/Den
 function set(){if(o==='off'){D.removeAttribute('data-theme');return}var n=parseInt(o,10),v=(n>=1&&n<=12)?('0'+n).slice(-2):mon();if(D.getAttribute('data-theme')!==v)D.setAttribute('data-theme',v)}
 set();setInterval(set,60000);})();</script>
 </head>
-<body data-grat-from="10-30" data-grat-to="11-30" data-ver="518242e5097f" data-rotate="30" data-tz="America/Denver" data-last="2026-12-24T20:04:26-07:00" data-stale-days="8" data-week-start="2026-12-20" data-build-date="2026-12-24"><div id="thdeco" aria-hidden="true"><i></i><i></i><i></i></div>
+<body data-grat-from="10-30" data-grat-to="11-30" data-ver="4f4ed23b7287" data-rotate="30" data-tz="America/Denver" data-last="2026-12-24T20:04:26-07:00" data-stale-days="8" data-week-start="2026-12-20" data-build-date="2026-12-24"><div id="thdeco" aria-hidden="true"><i></i><i></i><i></i></div>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
 <defs>
 <symbol id="i-fball" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.2" ry="6.2" transform="rotate(-45 12 12)"/><path d="M9 15l6-6M9.6 12.6l2 2M11 11l2 2M12.4 9.4l2 2"/></symbol>
@@ -4548,29 +4548,6 @@ set();setInterval(set,60000);})();</script>
     setInterval(function(){wi.textContent='viewport '+innerWidth+'\u00d7'+innerHeight+'  dpr '+(window.devicePixelRatio||1)+
       '\nscreen '+screen.width+'\u00d7'+screen.height+'  fs '+(B.getAttribute('data-fs')||'')+'\nwake lock: '+wlState+'\n'+navigator.userAgent;},1000);}
   tick(); setInterval(tick,15000);
-})();
-</script>
-<style>
-/* hidden HQ gate: invisible 5-tap target, top-right corner (about 90x90 px). Sits above #stage but below every popup (18+). */
-#hqgate{position:fixed;top:0;right:0;width:90px;height:90px;z-index:15;background:transparent;opacity:0;border:0;margin:0;padding:0;
-  touch-action:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-</style>
-<div id="hqgate" aria-hidden="true"></div>
-<script>
-(function(){
-  // 5 taps (pointerup) on the invisible top-right target, all within 3 s of the first tap, open /secret-agent-hq/.
-  // Fewer taps do nothing. Events are stopped here, so taps in this corner never reach #stage or other handlers.
-  var g=document.getElementById('hqgate'); if(!g) return;
-  var taps=[], HQ_N=5, HQ_WIN=3000, going=0;
-  function stop(ev){ev.stopPropagation();}
-  ['pointerdown','pointercancel','click','touchstart','touchend','contextmenu'].forEach(function(t){g.addEventListener(t,function(ev){stop(ev);if(t==='contextmenu')ev.preventDefault();});});
-  g.addEventListener('pointerup',function(ev){
-    ev.stopPropagation(); if(going) return;
-    var now=Date.now();
-    taps=taps.filter(function(t){return now-t<=HQ_WIN;});
-    taps.push(now);
-    if(taps.length>=HQ_N){taps=[];going=1;location.href='/secret-agent-hq/';}
-  });
 })();
 </script>
 <style>
