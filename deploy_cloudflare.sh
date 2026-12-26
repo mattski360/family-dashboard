@@ -14,7 +14,8 @@ set -a; . "$ENV"; set +a
 export PATH="$TOOLS/node_modules/.bin:$PATH"
 STAGE=$(mktemp -d /tmp/fd-cf-XXXXXX); trap 'rm -rf "$STAGE"' EXIT
 cp index.html "$STAGE/"
-for d in v2 v3 landscape landscape-a landscape-b assets; do   # (old chores-*/cfm-* mockups no longer published)
+[ -f _redirects ] && cp _redirects "$STAGE/"
+for d in v2 v3 landscape landscape-a landscape-b assets secret-agent-hq; do   # (old chores-*/cfm-* mockups no longer published)
   [ -d "$d" ] && cp -r "$d" "$STAGE/"; done
 # fight song (gitignored, Cloudflare only): enable it in the staged pages
 if [ -f "$STAGE/assets/cougar-song.mp3" ]; then
